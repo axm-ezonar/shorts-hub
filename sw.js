@@ -1,6 +1,6 @@
 /* Offline shell for Shorts Hub. Embeds and the YouTube API always go to the network. */
 
-const CACHE = 'shorts-hub-v3';
+const CACHE = 'shorts-hub-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -35,6 +35,20 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // TikTok/Instagram/YouTube go straight to the network
+
+  // the feed file should always be fresh-first, cache only as a fallback
+  if (url.pathname.endsWith('/discover.json')) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(req, copy));
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
 
   if (req.mode === 'navigate') {
     event.respondWith(

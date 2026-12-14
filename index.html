@@ -34,7 +34,7 @@
 
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button class="tab is-active" data-tab="library" role="tab" aria-selected="true">Library <span class="count" id="libCount">0</span></button>
-    <button class="tab" data-tab="discover" role="tab" aria-selected="false">Discover</button>
+    <button class="tab" data-tab="discover" role="tab" aria-selected="false">Fresh</button>
   </nav>
 
   <main>
@@ -77,12 +77,12 @@
     <section id="view-discover" class="view" role="tabpanel" hidden>
       <div class="discover-head">
         <div>
-          <h2>YouTube Shorts</h2>
-          <p class="muted" id="feedNote">Official YouTube Data API · free quota</p>
+          <h2>Fresh uploads</h2>
+          <p class="muted" id="feedNote">Recent uploads from channels you follow</p>
         </div>
         <button class="ghost small" id="refreshFeed">Refresh</button>
       </div>
-      <div id="topicChips" class="chips"></div>
+      <div id="channelChips" class="chips" hidden></div>
       <div id="feedStatus" class="feed-status" hidden></div>
       <div id="feedList" class="feed"></div>
     </section>
@@ -100,26 +100,12 @@
   </div>
 
   <div class="sheet-body">
-    <label class="field">
-      <span class="field-label">YouTube Data API key</span>
-      <input id="apiKeyInput" type="password" placeholder="AIza…" autocomplete="off" spellcheck="false">
-      <span class="field-help">Used only for the Discover feed. Stored on this device. Get one free at console.cloud.google.com → enable “YouTube Data API v3” → create an API key.</span>
-    </label>
-    <div class="field-row">
-      <label class="field">
-        <span class="field-label">Region</span>
-        <select id="regionSelect">
-          <option value="EG">Egypt</option>
-          <option value="SA">Saudi Arabia</option>
-          <option value="AE">UAE</option>
-          <option value="US">United States</option>
-          <option value="GB">United Kingdom</option>
-          <option value="IN">India</option>
-        </select>
-      </label>
-      <button class="primary" id="saveKey">Save</button>
+    <div class="field">
+      <span class="field-label">Fresh tab channels</span>
+      <span class="field-help">The Fresh tab lists recent uploads from a set of YouTube channels. One GitHub Action pulls the public channel feeds every 6 hours and writes discover.json; the channel list lives in channels.json.</span>
+      <a class="ghost" href="https://github.com/axm-ezonar/shorts-hub/blob/main/channels.json" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none;margin-top:10px">Edit channels.json</a>
+      <p class="hint" id="channelStatus"></p>
     </div>
-    <p class="hint" id="keyStatus"></p>
 
     <hr>
 

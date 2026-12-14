@@ -1,0 +1,40 @@
+name: Refresh discover feed
+
+# Pulls the latest uploads from the channels in channels.json using YouTube's
+# public RSS feeds (no API key, no quota) and commits discover.json.
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build discover.json
+        run: node scripts/build-discover.mjs
+
+      - name: Commit if it changed
+        run: |
+          git config user.name "shorts-hub feed"
+          git config user.email "actions@users.noreply.github.com"
+          if git diff --quiet -- discover.json; then
+            echo "discover.json unchanged"
+          else
+            git add discover.json
+            git commit -m "Refresh discover feed"
+            git push
+          fi

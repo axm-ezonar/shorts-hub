@@ -9,17 +9,6 @@ const STORE = {
   feed: 'shortsHub.feed.v1',
 };
 
-const FEED_CACHE_MS = 6 * 60 * 60 * 1000; // keep the daily YouTube quota healthy
-
-const TOPICS = [
-  { id: 'trending', label: 'Trending', q: '#shorts' },
-  { id: 'gaming', label: 'Gaming', q: '#shorts gaming' },
-  { id: 'music', label: 'Music', q: '#shorts music' },
-  { id: 'football', label: 'Football', q: '#shorts football' },
-  { id: 'tech', label: 'Tech', q: '#shorts tech' },
-  { id: 'funny', label: 'Funny', q: '#shorts funny' },
-  { id: 'food', label: 'Food', q: '#shorts food' },
-];
 
 const PLATFORM = {
   tiktok: { name: 'TikTok', cls: 'badge--tiktok' },
@@ -29,13 +18,13 @@ const PLATFORM = {
 
 const state = {
   items: load(STORE.items, []),
-  settings: Object.assign({ apiKey: '', region: 'EG', topic: 'trending' }, load(STORE.settings, {})),
+  settings: Object.assign({}, load(STORE.settings, {})),
   tab: 'library',
   query: '',
   sort: 'newest',
   tag: '',
   playingId: null,
-  feed: { status: 'idle', items: [], error: '', at: 0 },
+  feed: { status: 'idle', data: null, error: '', at: 0, channel: '' },
 };
 
 let deferredInstall = null;
@@ -529,18 +518,11 @@ function fallbackEl(item, message) {
   return box;
 }
 
-/* --------------------------- discover feed --------------------------- */
+/* --------------------------- fresh uploads (RSS-backed) --------------------------- */
 
-function currentTopic() {
-  return TOPICS.find((t) => t.id === state.settings.topic) || TOPICS[0];
-}
-
-function renderTopics() {
-  const box = $('#topicChips');
-  box.innerHTML = TOPICS.map((t) =>
-    '<button class="chip' + (t.id === currentTopic().id ? ' is-on' : '') + '" data-topic="' + t.id + '">' + esc(t.label) + '</button>'
-  ).join('');
-}
+const FEED_FILE = 'discover.json';
+const FEED_CACHE = 'shortsHub.feed.v2';
+const FEED_CACHE_MS = 60 * 60 * 1000; // the Action refreshes every 6h; an hour of local cache is plenty
 
 function setFeedStatus(html) {
   const el = $('#feedStatus');
@@ -549,103 +531,56 @@ function setFeedStatus(html) {
   el.innerHTML = html;
 }
 
+function feedChannels(data) {
+  const map = new Map();
+  (data && Array.isArray(data.items) ? data.items : []).forEach((v) => {
+    const key = v.channelId || v.channel;
+    if (key && v.channel) map.set(key, v.channel);
+  });
+  return Array.from(map, ([id, name]) => ({ id, name }));
+}
+
+function renderChannelChips() {
+  const box = $('#channelChips');
+  const channels = feedChannels(state.feed.data);
+  if (!channels.length) { box.hidden = true; box.innerHTML = ''; return; }
+  box.hidden = false;
+  box.innerHTML = ['<button class="chip' + (state.feed.channel ? '' : ' is-on') + '" data-channel="">All channels</button>']
+    .concat(channels.map((c) =>
+      '<button class="chip' + (state.feed.channel === c.id ? ' is-on' : '') + '" data-channel="' + esc(c.id) + '">' + esc(c.name) + '</button>'
+    ))
+    .join('');
+}
+
 async function loadFeed(force) {
-  const topic = currentTopic();
-  const cache = load(STORE.feed, null);
-  const cacheFresh = cache && cache.topic === topic.id && Date.now() - cache.at < FEED_CACHE_MS;
-
-  if (!force && cacheFresh) {
-    state.feed = { status: 'ready', items: cache.items, error: '', at: cache.at };
+  const cached = load(FEED_CACHE, null);
+  if (!force && cached && cached.data && Date.now() - cached.at < FEED_CACHE_MS) {
+    state.feed = { status: 'ready', data: cached.data, error: '', at: cached.at, channel: state.feed.channel };
     renderFeed();
     return;
   }
 
-  const key = (state.settings.apiKey || '').trim();
-  if (!key) {
-    state.feed = { status: 'nokey', items: [], error: '', at: 0 };
-    renderFeed();
-    return;
-  }
-
-  state.feed = { status: 'loading', items: [], error: '', at: 0 };
+  state.feed = { status: 'loading', data: state.feed.data, error: '', at: state.feed.at, channel: state.feed.channel };
   renderFeed();
 
   try {
-    const region = state.settings.region || 'EG';
-    const searchUrl = 'https://www.googleapis.com/youtube/v3/search'
-      + '?part=snippet&type=video&videoDuration=short&order=viewCount&maxResults=25'
-      + '&regionCode=' + encodeURIComponent(region)
-      + '&relevanceLanguage=en'
-      + '&q=' + encodeURIComponent(topic.q)
-      + '&key=' + encodeURIComponent(key);
-
-    const searchRes = await fetch(searchUrl);
-    if (!searchRes.ok) throw new Error(await youtubeError(searchRes));
-    const searchData = await searchRes.json();
-    const hits = (searchData.items || []).filter((it) => it.id && it.id.videoId);
-    if (!hits.length) throw new Error('YouTube returned no videos for this topic.');
-
-    const ids = hits.map((it) => it.id.videoId).join(',');
-    const detailUrl = 'https://www.googleapis.com/youtube/v3/videos'
-      + '?part=contentDetails,statistics&id=' + ids
-      + '&key=' + encodeURIComponent(key);
-    const detailRes = await fetch(detailUrl);
-    if (!detailRes.ok) throw new Error(await youtubeError(detailRes));
-    const detailData = await detailRes.json();
-    const durations = {};
-    (detailData.items || []).forEach((v) => {
-      durations[v.id] = { seconds: isoDurationToSeconds(v.contentDetails && v.contentDetails.duration), views: v.statistics && Number(v.statistics.viewCount) };
-    });
-
-    const items = hits.map((it) => {
-      const id = it.id.videoId;
-      const extra = durations[id] || {};
-      return {
-        videoId: id,
-        title: (it.snippet && it.snippet.title) || 'YouTube video',
-        channel: (it.snippet && it.snippet.channelTitle) || '',
-        thumb: (it.snippet && it.snippet.thumbnails && (it.snippet.thumbnails.medium || it.snippet.thumbnails.default) && (it.snippet.thumbnails.medium || it.snippet.thumbnails.default).url) || '',
-        seconds: extra.seconds || 0,
-        views: extra.views || 0,
-        url: 'https://www.youtube.com/shorts/' + id,
-      };
-    }).filter((v) => v.seconds > 0 && v.seconds <= 181); // Shorts run up to 3 minutes
-
-    if (!items.length) throw new Error('No Shorts came back for this topic. Try another one.');
-
-    save(STORE.feed, { topic: topic.id, at: Date.now(), items });
-    state.feed = { status: 'ready', items, error: '', at: Date.now() };
+    const res = await fetch(FEED_FILE + (force ? '?v=' + Date.now() : ''), force ? { cache: 'no-store' } : undefined);
+    if (!res.ok) {
+      throw new Error(res.status === 404
+        ? 'The feed file is not there yet (the first refresh may still be running).'
+        : 'The feed request failed with HTTP ' + res.status + '.');
+    }
+    const data = await res.json();
+    const items = (Array.isArray(data.items) ? data.items : []).filter((v) => v && v.videoId);
+    if (!items.length) throw new Error('The feed has no videos in it right now.');
+    const clean = Object.assign({}, data, { items });
+    save(FEED_CACHE, { at: Date.now(), data: clean });
+    state.feed = { status: 'ready', data: clean, error: '', at: Date.now(), channel: state.feed.channel };
     renderFeed();
   } catch (err) {
-    state.feed = { status: 'error', items: [], error: err.message || 'Could not load the feed.', at: 0 };
+    state.feed = { status: 'error', data: null, error: err.message || 'Could not load the feed.', at: 0, channel: state.feed.channel };
     renderFeed();
   }
-}
-
-async function youtubeError(res) {
-  let detail = '';
-  try {
-    const body = await res.json();
-    detail = body && body.error && body.error.message ? body.error.message : '';
-  } catch (err) { /* ignore */ }
-  if (res.status === 400) return detail || 'YouTube rejected the API key. Check it in Settings.';
-  if (res.status === 403) return detail || 'YouTube quota or key restriction blocked this request.';
-  return detail || ('YouTube API error ' + res.status);
-}
-
-function isoDurationToSeconds(iso) {
-  if (!iso) return 0;
-  const m = /^P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(iso);
-  if (!m) return 0;
-  return (Number(m[1] || 0) * 86400) + (Number(m[2] || 0) * 3600) + (Number(m[3] || 0) * 60) + Number(m[4] || 0);
-}
-
-function formatViews(n) {
-  if (!n) return '';
-  if (n >= 1e9) return (n / 1e9).toFixed(1).replace(/\.0$/, '') + 'B views';
-  if (n >= 1e6) return (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M views';
-  if (n >= 1e3) return (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'K views';
-  return n + ' views';
 }
 
 function renderFeed() {
@@ -653,46 +588,50 @@ function renderFeed() {
   const feed = state.feed;
   list.innerHTML = '';
 
-  if (feed.status === 'nokey') {
-    setFeedStatus(
-      '<strong>Add a free YouTube API key to turn this on.</strong><br>' +
-      'The Discover feed uses the official YouTube Data API (10,000 free units a day). ' +
-      'Open Settings, paste a key from console.cloud.google.com, and it loads here. ' +
-      'Your saved links work without it.'
-    );
-    $('#feedNote').textContent = 'Needs a YouTube Data API key';
-    return;
-  }
-
   if (feed.status === 'loading') {
-    setFeedStatus('Loading Shorts from YouTube…');
+    setFeedStatus('Loading the latest uploads\u2026');
     return;
   }
 
   if (feed.status === 'error') {
-    setFeedStatus('<strong>Could not load the feed.</strong><br>' + esc(feed.error) + '<br>You can still save and play links.');
-    $('#feedNote').textContent = 'Official YouTube Data API';
+    setFeedStatus('<strong>No fresh videos right now.</strong><br>' + esc(feed.error) +
+      '<br>Your saved links still work. <button class="ghost small" id="retryFeed" style="margin-top:10px">Try again</button>');
+    const retry = $('#retryFeed');
+    if (retry) retry.addEventListener('click', () => loadFeed(true));
+    $('#feedNote').textContent = 'Recent uploads from your channels';
     return;
   }
 
-  if (feed.status === 'idle') {
-    setFeedStatus('Loading Shorts from YouTube…');
+  if (feed.status !== 'ready') {
+    setFeedStatus('Loading the latest uploads\u2026');
     return;
   }
 
   setFeedStatus('');
-  $('#feedNote').textContent = 'Official YouTube Data API · updated ' + timeAgo(feed.at);
+  const data = feed.data;
+  const channels = feedChannels(data);
+  const when = data.generatedAt ? Date.parse(data.generatedAt) : feed.at;
+  $('#feedNote').textContent = 'Recent uploads from ' + channels.length + ' channel' + (channels.length === 1 ? '' : 's') +
+    (Number.isFinite(when) ? ' \u00b7 refreshed ' + timeAgo(when) : '');
+  renderChannelChips();
 
-  feed.items.forEach((video) => {
+  const items = (data.items || []).filter((v) => !state.feed.channel || (v.channelId || v.channel) === state.feed.channel);
+  if (!items.length) {
+    setFeedStatus('Nothing from that channel in the latest pull. Tap "All channels".');
+    return;
+  }
+
+  items.forEach((video) => {
     const card = document.createElement('article');
     card.className = 'feed-card';
     const saved = state.items.some((it) => it.platform === 'youtube' && it.videoId === video.videoId);
     card.innerHTML =
-      (video.thumb ? '<img src="' + esc(video.thumb) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '') +
+      (video.thumbnail ? '<img src="' + esc(video.thumbnail) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '') +
       '<div class="feed-body">' +
         '<span class="badge badge--youtube">YouTube</span>' +
         '<h3 class="feed-title">' + esc(video.title) + '</h3>' +
-        '<p class="feed-sub">' + esc(video.channel) + (video.views ? ' · ' + formatViews(video.views) : '') + '</p>' +
+        '<p class="feed-sub">' + esc(video.channel || '') +
+          (video.published ? ' \u00b7 ' + esc(timeAgo(Date.parse(video.published) || Date.now())) : '') + '</p>' +
         '<div class="feed-actions">' +
           '<button class="ghost small" data-feed-act="play">Play</button>' +
           '<button class="ghost small' + (saved ? ' is-on' : '') + '" data-feed-act="save">' + (saved ? 'Saved' : 'Save') + '</button>' +
@@ -705,18 +644,11 @@ function renderFeed() {
       if (!btn) return;
       if (btn.dataset.feedAct === 'save') {
         const created = addFromLink(video.url, { title: video.title });
-        if (created) {
-          state.playingId = null;
-          renderFeed();
-          toast('Saved to your library');
-        }
+        if (created) { renderFeed(); toast('Saved to your library'); }
       } else if (btn.dataset.feedAct === 'play') {
         const slot = card.querySelector('.player-slot');
-        if (slot.childElementCount) {
-          slot.innerHTML = '';
-          btn.textContent = 'Play';
-          return;
-        }
+        if (slot.childElementCount) { slot.innerHTML = ''; card.classList.remove('is-playing'); btn.textContent = 'Play'; return; }
+        card.classList.add('is-playing');
         const wrap = document.createElement('div');
         wrap.className = 'player player--yt';
         const frame = document.createElement('iframe');
@@ -727,6 +659,11 @@ function renderFeed() {
         frame.style.cssText = 'width:100%;aspect-ratio:9/16;height:auto;border:0;display:block;max-width:100%;';
         wrap.appendChild(frame);
         slot.appendChild(wrap);
+        const fallback = document.createElement('p');
+        fallback.className = 'embed-note';
+        fallback.innerHTML = 'If it will not play here, open it in ' +
+          '<a href="' + esc(video.url) + '" target="_blank" rel="noopener noreferrer">YouTube</a>.';
+        slot.appendChild(fallback);
         btn.textContent = 'Close';
       }
     });
@@ -747,8 +684,7 @@ function setTab(tab) {
   $('#view-library').hidden = tab !== 'library';
   $('#view-discover').hidden = tab !== 'discover';
   if (tab === 'discover') {
-    renderTopics();
-    if (state.feed.status === 'idle') loadFeed(false);
+    if (state.feed.status === 'idle' || state.feed.status === 'error') loadFeed(false);
     else renderFeed();
   }
 }
@@ -756,10 +692,15 @@ function setTab(tab) {
 function openSheet() {
   $('#sheetBackdrop').hidden = false;
   $('#settingsSheet').hidden = false;
-  $('#apiKeyInput').value = state.settings.apiKey || '';
-  $('#regionSelect').value = state.settings.region || 'EG';
   $('#storageNote').textContent = state.items.length + ' video' + (state.items.length === 1 ? '' : 's') + ' saved on this device.';
-  $('#keyStatus').textContent = state.settings.apiKey ? 'A key is saved on this device.' : '';
+  const data = state.feed.data;
+  const count = data && Array.isArray(data.channels) ? data.channels.length : 0;
+  const status = $('#channelStatus');
+  if (status) {
+    status.textContent = count
+      ? count + ' channels feed the Fresh tab. Edit the list in channels.json and the next refresh picks it up.'
+      : 'The channel list is in channels.json. The Fresh tab fills after the next refresh.';
+  }
 }
 
 function closeSheet() {
@@ -804,16 +745,6 @@ function boot() {
   $('#closeSettings').addEventListener('click', closeSheet);
   $('#sheetBackdrop').addEventListener('click', closeSheet);
 
-  $('#saveKey').addEventListener('click', () => {
-    state.settings.apiKey = $('#apiKeyInput').value.trim();
-    state.settings.region = $('#regionSelect').value;
-    saveSettings();
-    localStorage.removeItem(STORE.feed);
-    state.feed = { status: 'idle', items: [], error: '', at: 0 };
-    $('#keyStatus').textContent = state.settings.apiKey ? 'Saved. Discover will use it now.' : 'Key cleared.';
-    toast(state.settings.apiKey ? 'API key saved' : 'API key cleared');
-  });
-
   $('#clearAll').addEventListener('click', () => {
     if (!state.items.length) { toast('Nothing saved yet'); return; }
     if (!window.confirm('Remove all ' + state.items.length + ' saved videos from this device?')) return;
@@ -837,13 +768,11 @@ function boot() {
 
   $('#refreshFeed').addEventListener('click', () => loadFeed(true));
 
-  $('#topicChips').addEventListener('click', (ev) => {
-    const chip = ev.target.closest('button[data-topic]');
+  $('#channelChips').addEventListener('click', (ev) => {
+    const chip = ev.target.closest('button[data-channel]');
     if (!chip) return;
-    state.settings.topic = chip.dataset.topic;
-    saveSettings();
-    renderTopics();
-    loadFeed(true);
+    state.feed.channel = chip.dataset.channel || '';
+    renderFeed();
   });
 
   $$('.empty-actions [data-demo]').forEach((btn) => {
