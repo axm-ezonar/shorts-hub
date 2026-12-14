@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shorts Hub</title>
+<meta name="description" content="Your own hub for TikTok, Instagram and YouTube short videos.">
+<meta name="theme-color" content="#08080c">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Shorts Hub">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5v15l14-7.5-14-7.5z"/></svg>
+      </span>
+      <div>
+        <h1>Shorts Hub</h1>
+        <p class="brand-sub">TikTok · Instagram · YouTube</p>
+      </div>
+    </div>
+    <button class="icon-btn" id="settingsBtn" aria-label="Settings" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.3a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.7 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15.1 4.7a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9v.09a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1.03z"/></svg>
+    </button>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab is-active" data-tab="library" role="tab" aria-selected="true">Library <span class="count" id="libCount">0</span></button>
+    <button class="tab" data-tab="discover" role="tab" aria-selected="false">Discover</button>
+  </nav>
+
+  <main>
+    <section id="view-library" class="view" role="tabpanel">
+      <form id="addForm" class="addbar" autocomplete="off">
+        <input id="linkInput" name="link" type="text" inputmode="url" enterkeyhint="done" placeholder="Paste a TikTok, Instagram or YouTube link" aria-label="Video link">
+        <button type="submit" class="primary" id="addBtn">Add</button>
+      </form>
+      <p id="addHint" class="hint" role="status" aria-live="polite"></p>
+
+      <div class="toolrow">
+        <div class="searchwrap">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="searchInput" type="search" placeholder="Search saved" aria-label="Search saved videos">
+        </div>
+        <select id="sortSelect" aria-label="Sort">
+          <option value="newest">Newest</option>
+          <option value="oldest">Oldest</option>
+          <option value="title">A–Z</option>
+          <option value="platform">Platform</option>
+        </select>
+      </div>
+
+      <div id="tagFilters" class="chips" hidden></div>
+      <div id="savedList" class="list"></div>
+      <div id="emptyState" class="empty" hidden>
+        <div class="empty-art" aria-hidden="true">
+          <span class="dot dot-tiktok"></span><span class="dot dot-ig"></span><span class="dot dot-yt"></span>
+        </div>
+        <h2>Nothing saved yet</h2>
+        <p>Paste a link above, or share a video to Shorts Hub from TikTok, Instagram or YouTube.</p>
+        <div class="empty-actions">
+          <button class="ghost" data-demo="tiktok">Try a TikTok link</button>
+          <button class="ghost" data-demo="instagram">Try an Instagram link</button>
+          <button class="ghost" data-demo="youtube">Try a YouTube link</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-discover" class="view" role="tabpanel" hidden>
+      <div class="discover-head">
+        <div>
+          <h2>YouTube Shorts</h2>
+          <p class="muted" id="feedNote">Official YouTube Data API · free quota</p>
+        </div>
+        <button class="ghost small" id="refreshFeed">Refresh</button>
+      </div>
+      <div id="topicChips" class="chips"></div>
+      <div id="feedStatus" class="feed-status" hidden></div>
+      <div id="feedList" class="feed"></div>
+    </section>
+  </main>
+</div>
+
+<div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+<div class="sheet" id="settingsSheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" hidden>
+  <div class="sheet-grab" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <h2 id="settingsTitle">Settings</h2>
+    <button class="icon-btn" id="closeSettings" aria-label="Close settings">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="sheet-body">
+    <label class="field">
+      <span class="field-label">YouTube Data API key</span>
+      <input id="apiKeyInput" type="password" placeholder="AIza…" autocomplete="off" spellcheck="false">
+      <span class="field-help">Used only for the Discover feed. Stored on this device. Get one free at console.cloud.google.com → enable “YouTube Data API v3” → create an API key.</span>
+    </label>
+    <div class="field-row">
+      <label class="field">
+        <span class="field-label">Region</span>
+        <select id="regionSelect">
+          <option value="EG">Egypt</option>
+          <option value="SA">Saudi Arabia</option>
+          <option value="AE">UAE</option>
+          <option value="US">United States</option>
+          <option value="GB">United Kingdom</option>
+          <option value="IN">India</option>
+        </select>
+      </label>
+      <button class="primary" id="saveKey">Save</button>
+    </div>
+    <p class="hint" id="keyStatus"></p>
+
+    <hr>
+
+    <h3>Install on your phone</h3>
+    <p class="muted small">Chrome on Android: tap the ⋮ menu, then “Add to Home screen” (or “Install app”). It opens full screen and keeps your saved list offline.</p>
+    <button class="ghost" id="installBtn" hidden>Install app</button>
+
+    <hr>
+
+    <h3>Your data</h3>
+    <p class="muted small"><span id="storageNote">0 videos saved on this device.</span> Nothing leaves your phone except the links you play and the Discover request to YouTube.</p>
+    <div class="row-actions">
+      <button class="ghost danger" id="clearAll">Clear saved list</button>
+      <button class="ghost" id="exportJson">Export as JSON</button>
+    </div>
+
+    <hr>
+    <p class="muted small" id="aboutLine">Shorts Hub · plays official embeds only · v1.0</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
