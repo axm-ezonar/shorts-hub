@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:15:23.047Z",
+ "generatedAt": "2026-12-15T13:57:55.687Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,26 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "UWzN4_ZZP_o",
+   "title": "Cast n Chill - Release Date Trailer | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-15T13:00:14+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/UWzN4_ZZP_o/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/UWzN4_ZZP_o"
+  },
+  {
+   "videoId": "38bteDevR5c",
+   "title": "Vibes ✅ Shoes ❌",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-15T09:12:21+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/38bteDevR5c/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/38bteDevR5c"
+  },
   {
    "videoId": "_x60WaryjVU",
    "title": "🔴 LIVE! MEETING THE AVENGERS at DOOMSDAY PREMIERE!",
@@ -131,16 +151,6 @@
    "published": "2026-12-14T15:30:26+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/P6E3s-Z-KEk/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/P6E3s-Z-KEk"
-  },
-  {
-   "videoId": "ueYDBKHQXx4",
-   "title": "Stardust: Wish of Witch - Launch Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-14T15:15:04+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/ueYDBKHQXx4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/ueYDBKHQXx4"
   },
   {
    "videoId": "VV3Vhj1grP0",
@@ -631,16 +641,6 @@
    "published": "2026-12-07T14:35:04+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/zY-ep8L9KGQ/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/zY-ep8L9KGQ"
-  },
-  {
-   "videoId": "DFqlyKlwdnc",
-   "title": "How To Train For World Firsts...",
-   "channel": "Red Bull",
-   "channelId": "UCblfuW_4rakIf2h6aqANefA",
-   "handle": "@RedBull",
-   "published": "2026-12-07T08:00:24+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/DFqlyKlwdnc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/DFqlyKlwdnc"
   },
   {
    "videoId": "m4sSThxGQL4",
