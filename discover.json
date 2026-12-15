@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T01:58:27.341Z",
+ "generatedAt": "2026-12-15T08:15:23.047Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -23,6 +23,16 @@
  "embedBlocked": 0,
  "items": [
   {
+   "videoId": "_x60WaryjVU",
+   "title": "🔴 LIVE! MEETING THE AVENGERS at DOOMSDAY PREMIERE!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-15T03:01:28+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/_x60WaryjVU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/_x60WaryjVU"
+  },
+  {
    "videoId": "Gh4wU9RUdh4",
    "title": "I’m at the Avengers: Doomsday Premiere right now! Join the live stream!",
    "channel": "Typical Gamer",
@@ -31,16 +41,6 @@
    "published": "2026-12-15T01:46:41+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/Gh4wU9RUdh4/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/Gh4wU9RUdh4"
-  },
-  {
-   "videoId": "_x60WaryjVU",
-   "title": "🔴 LIVE! MEETING THE AVENGERS at DOOMSDAY PREMIERE!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-15T00:06:50+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/_x60WaryjVU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/_x60WaryjVU"
   },
   {
    "videoId": "QQZ_dX5oFe4",
