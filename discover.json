@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T18:58:39.141Z",
+ "generatedAt": "2026-12-17T01:16:29.768Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,46 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "FKPw0JcmFrE",
+   "title": "Smartphone Awards 2026!",
+   "channel": "Marques Brownlee",
+   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+   "handle": "@MKBHD",
+   "published": "2026-12-16T22:47:30+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/FKPw0JcmFrE"
+  },
+  {
+   "videoId": "ymuWnBRNisc",
+   "title": "Mega Man: Dual Override - New Robot Masters Lineup Trailer | PS5 & PS4 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-16T22:30:38+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/ymuWnBRNisc/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/ymuWnBRNisc"
+  },
+  {
+   "videoId": "80Hk3Dc4XsE",
+   "title": "The History of Mega Man - Celebrating 39 Years | PlayStation",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-16T22:30:15+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/80Hk3Dc4XsE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/80Hk3Dc4XsE"
+  },
+  {
+   "videoId": "-7rurBIgjgw",
+   "title": "Live Video from the International Space Station (Official NASA Stream)",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-16T20:43:54+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/-7rurBIgjgw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/-7rurBIgjgw"
+  },
   {
    "videoId": "PMbtvGhwkXw",
    "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
@@ -143,16 +183,6 @@
    "url": "https://www.youtube.com/shorts/nupRKzorHsI"
   },
   {
-   "videoId": "puY2DY96tmQ",
-   "title": "ReVamp - Announcement Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-16T14:00:04+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/puY2DY96tmQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/puY2DY96tmQ"
-  },
-  {
    "videoId": "XtfgDLo_XqY",
    "title": "The Most Seamless Bike Swap 👏",
    "channel": "Red Bull",
@@ -191,16 +221,6 @@
    "published": "2026-12-15T17:00:29+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/3Fcf3dNAktQ/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/3Fcf3dNAktQ"
-  },
-  {
-   "videoId": "ONIX1CK4VK0",
-   "title": "Mistkeeper - Launch Trailer | PS5 & PS4 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-15T17:00:02+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/ONIX1CK4VK0/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/ONIX1CK4VK0"
   },
   {
    "videoId": "JzAc6mMDB14",
@@ -823,16 +843,6 @@
    "url": "https://www.youtube.com/shorts/K1hX54cdhA8"
   },
   {
-   "videoId": "Skn2FOv4TBA",
-   "title": "The Craziest Bodycam Footage on the Internet",
-   "channel": "Daily Dose Of Internet",
-   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
-   "handle": "@DailyDoseOfInternet",
-   "published": "2026-11-29T20:30:10+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/Skn2FOv4TBA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Skn2FOv4TBA"
-  },
-  {
    "videoId": "DrMw8fOxTGk",
    "title": "I Ate At Every Country’s Best Restaurant",
    "channel": "Nick DiGiovanni",
@@ -841,16 +851,6 @@
    "published": "2026-11-28T17:00:11+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/DrMw8fOxTGk/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/DrMw8fOxTGk"
-  },
-  {
-   "videoId": "ZvqYNSnsIDY",
-   "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-11-27T18:06:02+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/ZvqYNSnsIDY/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/ZvqYNSnsIDY"
   },
   {
    "videoId": "RQ5LAvNKGrE",
