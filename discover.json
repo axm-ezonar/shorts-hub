@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:12:43.621Z",
+ "generatedAt": "2026-12-17T18:59:17.182Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -23,14 +23,134 @@
  "embedBlocked": 0,
  "items": [
   {
-   "videoId": "XMy1VWtGHm0",
-   "title": "Escape the Backrooms - Afterparty Update | PS5 Games",
+   "videoId": "ZQCi0ekM3Tc",
+   "title": "Lords of the Fallen II - Aggression System Gameplay Trailer | PS5 Games",
    "channel": "PlayStation",
    "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
    "handle": "@PlayStation",
-   "published": "2026-12-17T12:00:13+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/XMy1VWtGHm0/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/XMy1VWtGHm0"
+   "published": "2026-12-17T18:15:14+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/ZQCi0ekM3Tc/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/ZQCi0ekM3Tc"
+  },
+  {
+   "videoId": "wBrkvY-mpi0",
+   "title": "Upcoming Games in 2027 | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T18:00:18+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/wBrkvY-mpi0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/wBrkvY-mpi0"
+  },
+  {
+   "videoId": "jjjIVIHjjC8",
+   "title": "Jumanji: Open World - Final Trailer | PlayStation",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T17:00:38+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jjjIVIHjjC8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/jjjIVIHjjC8"
+  },
+  {
+   "videoId": "rayLzY9I_Y8",
+   "title": "Kletka - Gastronom DLC Launch Trailer | PS5 & PS4 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T17:00:26+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/rayLzY9I_Y8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/rayLzY9I_Y8"
+  },
+  {
+   "videoId": "eWpr7qU8hJs",
+   "title": "Beast Games: Season 3",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-17T17:00:02+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/eWpr7qU8hJs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/eWpr7qU8hJs"
+  },
+  {
+   "videoId": "5sI0GF9YvW4",
+   "title": "Scientists Found Fish Getting High At The Bottom of Antarctica. Ocean Unknown Ep 2 out now!",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-17T17:00:02+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/5sI0GF9YvW4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/5sI0GF9YvW4"
+  },
+  {
+   "videoId": "Yx2D2nubGrE",
+   "title": "Stranger Than Heaven - Prologue Demo Trailer | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T16:15:32+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Yx2D2nubGrE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Yx2D2nubGrE"
+  },
+  {
+   "videoId": "EaIRznpJZe8",
+   "title": "Hot Wheels Infinite Rush - Ferrari Expansion Pack | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T16:00:15+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/EaIRznpJZe8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/EaIRznpJZe8"
+  },
+  {
+   "videoId": "co6G81wOYhY",
+   "title": "Extreme temperatures, dust, drops… Just how much can a PS5 console take?",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T15:18:09+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/co6G81wOYhY/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/co6G81wOYhY"
+  },
+  {
+   "videoId": "X6b5YV9zVRk",
+   "title": "Trying to Escape 6-STARS in GTA 6! (Free Roam)",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-17T15:00:12+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/X6b5YV9zVRk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/X6b5YV9zVRk"
+  },
+  {
+   "videoId": "81NcZWgCmaE",
+   "title": "CarX Street - Beyond the Limits Update Trailer | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T14:45:01+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/81NcZWgCmaE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/81NcZWgCmaE"
+  },
+  {
+   "videoId": "4pHL1gKEbjU",
+   "title": "Can Will Smith Survive 24 Hours In The Desert? | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-17T14:00:30+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/4pHL1gKEbjU"
+  },
+  {
+   "videoId": "OQqZc8jLkHg",
+   "title": "Build it before you build it. ✈️",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-17T14:00:04+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/OQqZc8jLkHg"
   },
   {
    "videoId": "KopRwfR2RJg",
@@ -53,36 +173,6 @@
    "url": "https://www.youtube.com/shorts/FihpdrFADzw"
   },
   {
-   "videoId": "6eWMEP2zr9k",
-   "title": "Gungrave G.O.R.E: Blood Heat - Release Date Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-17T07:00:15+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/6eWMEP2zr9k/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/6eWMEP2zr9k"
-  },
-  {
-   "videoId": "Hb0a5YT_9_Y",
-   "title": "Nioh 3 - Bloody Insurrection DLC Vol. 2 Launch Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-17T05:15:18+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/Hb0a5YT_9_Y/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Hb0a5YT_9_Y"
-  },
-  {
-   "videoId": "c8f-pgYUtdk",
-   "title": "Power-up with Astro Bot and take on a supersized adventure on PS5",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-17T02:21:39+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/c8f-pgYUtdk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/c8f-pgYUtdk"
-  },
-  {
    "videoId": "FKPw0JcmFrE",
    "title": "Smartphone Awards 2026!",
    "channel": "Marques Brownlee",
@@ -91,26 +181,6 @@
    "published": "2026-12-16T22:47:30+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/FKPw0JcmFrE"
-  },
-  {
-   "videoId": "ymuWnBRNisc",
-   "title": "Mega Man: Dual Override - New Robot Masters Lineup Trailer | PS5 & PS4 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-16T22:30:38+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/ymuWnBRNisc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/ymuWnBRNisc"
-  },
-  {
-   "videoId": "80Hk3Dc4XsE",
-   "title": "The History of Mega Man - Celebrating 39 Years | PlayStation",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-16T22:30:15+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/80Hk3Dc4XsE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/80Hk3Dc4XsE"
   },
   {
    "videoId": "-7rurBIgjgw",
@@ -123,14 +193,14 @@
    "url": "https://www.youtube.com/shorts/-7rurBIgjgw"
   },
   {
-   "videoId": "PMbtvGhwkXw",
-   "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-16T18:00:30+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/PMbtvGhwkXw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/PMbtvGhwkXw"
+   "videoId": "R19FrlmQu7I",
+   "title": "NASA’s SpaceX Crew-13 Dragon Spacecraft Port Relocation",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-16T17:12:42+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/R19FrlmQu7I/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/R19FrlmQu7I"
   },
   {
    "videoId": "yONdBw2PLZo",
@@ -151,16 +221,6 @@
    "published": "2026-12-16T17:00:07+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/hUYP14z7zOQ/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/hUYP14z7zOQ"
-  },
-  {
-   "videoId": "7iblWufbAPI",
-   "title": "Armatus - Launch Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-16T17:00:02+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/7iblWufbAPI/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/7iblWufbAPI"
   },
   {
    "videoId": "QkTo6TBFAMA",
@@ -343,16 +403,6 @@
    "url": "https://www.youtube.com/shorts/fz-4C5jB7mU"
   },
   {
-   "videoId": "XCLKRP1RvJY",
-   "title": "My First Pirating Attempt Didn’t Go Well…",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-13T17:46:23+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/XCLKRP1RvJY/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/XCLKRP1RvJY"
-  },
-  {
    "videoId": "8sHkSNDPHzw",
    "title": "Worlds Record Gingerbread house 🎄",
    "channel": "Zach King",
@@ -433,16 +483,6 @@
    "url": "https://www.youtube.com/shorts/yYiZ8Skh-W8"
   },
   {
-   "videoId": "A1xI2dPoXTs",
-   "title": "Dismantling Drug Smuggling Networks | To Catch A Smuggler MEGA Episode",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-12T14:00:13+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/A1xI2dPoXTs/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/A1xI2dPoXTs"
-  },
-  {
    "videoId": "w32ACo-P_pQ",
    "title": "I’m the Bodyguard of a Billionaire Girl | Alan’s Universe",
    "channel": "Alan's Universe",
@@ -461,16 +501,6 @@
    "published": "2026-12-12T08:00:23+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/YHZTgxkoN8w/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/YHZTgxkoN8w"
-  },
-  {
-   "videoId": "xFETyvDL5fs",
-   "title": "The health lessons that could help Thor in #AvengersDoomsday",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-11T22:00:01+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/xFETyvDL5fs/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/xFETyvDL5fs"
   },
   {
    "videoId": "UbFxwXOqi9Y",
@@ -611,16 +641,6 @@
    "published": "2026-12-09T17:30:50+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/wPoXRWqbUe4/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/wPoXRWqbUe4"
-  },
-  {
-   "videoId": "1gU7bYJtAag",
-   "title": "How is AI changing molecular discovery?",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-09T16:41:34+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/1gU7bYJtAag/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/1gU7bYJtAag"
   },
   {
    "videoId": "BK2vRTanzY4",
@@ -821,26 +841,6 @@
    "published": "2026-12-01T14:33:58+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/kc2J5-898aA/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/kc2J5-898aA"
-  },
-  {
-   "videoId": "OcSLIfTf4uY",
-   "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-01T08:06:31+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/OcSLIfTf4uY/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/OcSLIfTf4uY"
-  },
-  {
-   "videoId": "K1hX54cdhA8",
-   "title": "Can Arnold Schwarzenegger Guess the Weight?",
-   "channel": "MrBeast",
-   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
-   "handle": "@MrBeast",
-   "published": "2026-11-30T17:00:23+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/K1hX54cdhA8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/K1hX54cdhA8"
   },
   {
    "videoId": "DrMw8fOxTGk",
