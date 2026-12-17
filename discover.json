@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T07:16:24.234Z",
+ "generatedAt": "2026-12-17T13:12:43.621Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,46 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "XMy1VWtGHm0",
+   "title": "Escape the Backrooms - Afterparty Update | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T12:00:13+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/XMy1VWtGHm0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/XMy1VWtGHm0"
+  },
+  {
+   "videoId": "KopRwfR2RJg",
+   "title": "Building More Efficient AI Factories from Design to Production",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-17T11:00:10+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/KopRwfR2RJg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/KopRwfR2RJg"
+  },
+  {
+   "videoId": "FihpdrFADzw",
+   "title": "Just Another Day In The Air 👀",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-17T08:00:23+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/FihpdrFADzw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/FihpdrFADzw"
+  },
+  {
+   "videoId": "6eWMEP2zr9k",
+   "title": "Gungrave G.O.R.E: Blood Heat - Release Date Trailer | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-17T07:00:15+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/6eWMEP2zr9k/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/6eWMEP2zr9k"
+  },
   {
    "videoId": "Hb0a5YT_9_Y",
    "title": "Nioh 3 - Bloody Insurrection DLC Vol. 2 Launch Trailer | PS5 Games",
@@ -123,16 +163,6 @@
    "url": "https://www.youtube.com/shorts/7iblWufbAPI"
   },
   {
-   "videoId": "p9BF8Tq3sx4",
-   "title": "Rideshare \"Stimulator\" - Stimulation Depth Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-16T16:00:34+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/p9BF8Tq3sx4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/p9BF8Tq3sx4"
-  },
-  {
    "videoId": "QkTo6TBFAMA",
    "title": "Not again!?",
    "channel": "Zach King",
@@ -151,16 +181,6 @@
    "published": "2026-12-16T15:00:36+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/wW9rLqcOpBA/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/wW9rLqcOpBA"
-  },
-  {
-   "videoId": "GokXWUoo9nk",
-   "title": "Arcade Archives Ridge Racer 2 - Out Now | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-16T15:00:26+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/GokXWUoo9nk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/GokXWUoo9nk"
   },
   {
    "videoId": "n5Or9daICgw",
@@ -603,16 +623,6 @@
    "url": "https://www.youtube.com/shorts/1gU7bYJtAag"
   },
   {
-   "videoId": "T7MbX0Lcnrc",
-   "title": "Advancing Autonomous Vehicle Safety with NVIDIA Halos",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-09T16:33:33+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/T7MbX0Lcnrc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/T7MbX0Lcnrc"
-  },
-  {
    "videoId": "BK2vRTanzY4",
    "title": "More $1 Kitchen Gadgets",
    "channel": "Nick DiGiovanni",
@@ -621,16 +631,6 @@
    "published": "2026-12-09T14:00:01+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/BK2vRTanzY4/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/BK2vRTanzY4"
-  },
-  {
-   "videoId": "umwS1BynBeo",
-   "title": "Switching Bikes Mid-air 😳",
-   "channel": "Red Bull",
-   "channelId": "UCblfuW_4rakIf2h6aqANefA",
-   "handle": "@RedBull",
-   "published": "2026-12-09T09:31:06+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/umwS1BynBeo/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/umwS1BynBeo"
   },
   {
    "videoId": "B8BgMHfgxqE",
