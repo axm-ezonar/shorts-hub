@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:00:39.850Z",
+ "generatedAt": "2026-12-19T01:15:36.728Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,16 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "DSXsK8rLpRA",
+   "title": "Dimensionals - Launch Trailer | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-18T23:00:32+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DSXsK8rLpRA/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/DSXsK8rLpRA"
+  },
   {
    "videoId": "Xeejd4xm3fs",
    "title": "Ready for a well-rounded adventure?",
@@ -171,16 +181,6 @@
    "published": "2026-12-17T19:00:20+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/nzznpEBaJPM/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/nzznpEBaJPM"
-  },
-  {
-   "videoId": "ZQCi0ekM3Tc",
-   "title": "Lords of the Fallen II - Aggression System Gameplay Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-17T18:15:14+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/ZQCi0ekM3Tc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/ZQCi0ekM3Tc"
   },
   {
    "videoId": "CkgYbtpew7E",
