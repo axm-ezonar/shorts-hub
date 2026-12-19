@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:59:29.435Z",
+ "generatedAt": "2026-12-19T18:54:02.011Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,76 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "weAb6lw617k",
+   "title": "I Cooked Against Gordon Ramsay",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-19T17:00:21+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/weAb6lw617k/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/weAb6lw617k"
+  },
+  {
+   "videoId": "_ZUqEla8nko",
+   "title": "Guess The Flag",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-19T17:00:17+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/_ZUqEla8nko/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/_ZUqEla8nko"
+  },
+  {
+   "videoId": "LSKR1NUtAM4",
+   "title": "$100 Every Second You Survive 6 Stars",
+   "channel": "MrBeast Gaming",
+   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
+   "handle": "@MrBeastGaming",
+   "published": "2026-12-19T17:00:04+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/LSKR1NUtAM4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/LSKR1NUtAM4"
+  },
+  {
+   "videoId": "Zos0Yw-KlnM",
+   "title": "Never trust a pirate 🏴‍☠️",
+   "channel": "Zach King",
+   "channelId": "UCq8DICunczvLuJJq414110A",
+   "handle": "@ZachKing",
+   "published": "2026-12-19T15:43:17+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/Zos0Yw-KlnM/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Zos0Yw-KlnM"
+  },
+  {
+   "videoId": "YuSQ1P_imwE",
+   "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-19T15:00:17+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/YuSQ1P_imwE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/YuSQ1P_imwE"
+  },
+  {
+   "videoId": "Ep6I5qNaJ5U",
+   "title": "Powder Skiing at Night 🎬 Nikolai Schirmer #GoPro",
+   "channel": "GoPro",
+   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
+   "handle": "@GoPro",
+   "published": "2026-12-19T14:00:16+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Ep6I5qNaJ5U/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Ep6I5qNaJ5U"
+  },
+  {
+   "videoId": "89VT2fQhVIw",
+   "title": "How a Texas Football Player Became A Cartel Boss in Mexico",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-19T14:00:02+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/89VT2fQhVIw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/89VT2fQhVIw"
+  },
   {
    "videoId": "J2NeNC-PO7I",
    "title": "No Room For Error 🙅‍♂️",
@@ -193,16 +263,6 @@
    "url": "https://www.youtube.com/shorts/DCrWodpBgqQ"
   },
   {
-   "videoId": "nzznpEBaJPM",
-   "title": "Fireworks Mania - Launch Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-17T19:00:20+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/nzznpEBaJPM/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/nzznpEBaJPM"
-  },
-  {
    "videoId": "CkgYbtpew7E",
    "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
    "channel": "NASA",
@@ -213,16 +273,6 @@
    "url": "https://www.youtube.com/shorts/CkgYbtpew7E"
   },
   {
-   "videoId": "5sI0GF9YvW4",
-   "title": "Scientists Found Fish Getting High At The Bottom of Antarctica. Ocean Unknown Ep 2 out now!",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-17T17:00:02+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/5sI0GF9YvW4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/5sI0GF9YvW4"
-  },
-  {
    "videoId": "eWpr7qU8hJs",
    "title": "Beast Games: Season 3",
    "channel": "MrBeast",
@@ -231,6 +281,16 @@
    "published": "2026-12-17T17:00:02+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/eWpr7qU8hJs/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/eWpr7qU8hJs"
+  },
+  {
+   "videoId": "5sI0GF9YvW4",
+   "title": "Scientists Found Fish Getting High At The Bottom of Antarctica. Ocean Unknown Ep 2 out now!",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-17T17:00:02+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/5sI0GF9YvW4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/5sI0GF9YvW4"
   },
   {
    "videoId": "X6b5YV9zVRk",
@@ -471,16 +531,6 @@
    "published": "2026-12-15T01:46:41+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/Gh4wU9RUdh4/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/Gh4wU9RUdh4"
-  },
-  {
-   "videoId": "P6E3s-Z-KEk",
-   "title": "Paid content for @gileadsciences",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-14T15:30:26+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/P6E3s-Z-KEk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/P6E3s-Z-KEk"
   },
   {
    "videoId": "AIwxTRXPQHE",
@@ -803,26 +853,6 @@
    "url": "https://www.youtube.com/shorts/0qGlZiJfNd8"
   },
   {
-   "videoId": "Lbnb_HZP9io",
-   "title": "The Europa Concept (Full Documentary)",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-03T20:59:53+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/Lbnb_HZP9io/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Lbnb_HZP9io"
-  },
-  {
-   "videoId": "WnAiraprilk",
-   "title": "Bro Ordered the Full Shrek Package",
-   "channel": "Daily Dose Of Internet",
-   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
-   "handle": "@DailyDoseOfInternet",
-   "published": "2026-12-03T20:30:16+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/WnAiraprilk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/WnAiraprilk"
-  },
-  {
    "videoId": "td4ksJ7CrRM",
    "title": "Mini Alaskan Spine 🎬 Adria Millan #GoPro",
    "channel": "GoPro",
@@ -831,16 +861,6 @@
    "published": "2026-12-03T14:00:00+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/td4ksJ7CrRM/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/td4ksJ7CrRM"
-  },
-  {
-   "videoId": "fzbFM62A6VM",
-   "title": "Surfing with Dolphins 🎬 Nicholas Louw #GoPro",
-   "channel": "GoPro",
-   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
-   "handle": "@GoPro",
-   "published": "2026-12-02T14:00:16+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/fzbFM62A6VM/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/fzbFM62A6VM"
   },
   {
    "videoId": "DrMw8fOxTGk",
@@ -863,16 +883,6 @@
    "url": "https://www.youtube.com/shorts/RQ5LAvNKGrE"
   },
   {
-   "videoId": "mJEv9rk5Uqw",
-   "title": "World’s Best Street Foods",
-   "channel": "Nick DiGiovanni",
-   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
-   "handle": "@NickDiGiovanni",
-   "published": "2026-11-22T14:00:27+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/mJEv9rk5Uqw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/mJEv9rk5Uqw"
-  },
-  {
    "videoId": "bpHpXic_LOQ",
    "title": "Walking Across The Entire Map In GTA 6!",
    "channel": "MrBeast Gaming",
@@ -881,16 +891,6 @@
    "published": "2026-11-22T00:03:02+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/bpHpXic_LOQ/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/bpHpXic_LOQ"
-  },
-  {
-   "videoId": "Ra6sNe8s2Hc",
-   "title": "If You Steal a Car in GTA 6, I’ll Pay For It!",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-11-21T20:45:16+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/Ra6sNe8s2Hc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Ra6sNe8s2Hc"
   },
   {
    "videoId": "iYZ77j7v4GM",
