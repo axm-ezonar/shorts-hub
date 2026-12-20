@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:03:06.485Z",
+ "generatedAt": "2026-12-20T18:59:17.990Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,26 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "oNF5ZPnClUA",
+   "title": "I Cooked Against Gordon Ramsay",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-20T14:00:33+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/oNF5ZPnClUA/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/oNF5ZPnClUA"
+  },
+  {
+   "videoId": "m3l3JoTJdik",
+   "title": "We Searched a Sunken WWII Ship for the Lost Amber Room | Full Documentary | Nat Geo",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-20T14:00:33+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/m3l3JoTJdik/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/m3l3JoTJdik"
+  },
   {
    "videoId": "y4LLaJhACmY",
    "title": "Surely That's Not Possible 😏",
@@ -303,16 +323,6 @@
    "url": "https://www.youtube.com/shorts/CkgYbtpew7E"
   },
   {
-   "videoId": "eWpr7qU8hJs",
-   "title": "Beast Games: Season 3",
-   "channel": "MrBeast",
-   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
-   "handle": "@MrBeast",
-   "published": "2026-12-17T17:00:02+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/eWpr7qU8hJs/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/eWpr7qU8hJs"
-  },
-  {
    "videoId": "5sI0GF9YvW4",
    "title": "Scientists Found Fish Getting High At The Bottom of Antarctica. Ocean Unknown Ep 2 out now!",
    "channel": "National Geographic",
@@ -321,6 +331,16 @@
    "published": "2026-12-17T17:00:02+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/5sI0GF9YvW4/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/5sI0GF9YvW4"
+  },
+  {
+   "videoId": "eWpr7qU8hJs",
+   "title": "Beast Games: Season 3",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-17T17:00:02+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/eWpr7qU8hJs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/eWpr7qU8hJs"
   },
   {
    "videoId": "X6b5YV9zVRk",
@@ -491,16 +511,6 @@
    "published": "2026-12-15T20:30:24+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/RHxSo_2jh-U/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/RHxSo_2jh-U"
-  },
-  {
-   "videoId": "3Fcf3dNAktQ",
-   "title": "The Real Finding Nemo | Teaser Clip | National Geographic",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-15T17:00:29+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/3Fcf3dNAktQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/3Fcf3dNAktQ"
   },
   {
    "videoId": "JzAc6mMDB14",
@@ -861,16 +871,6 @@
    "published": "2026-12-03T14:00:00+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/td4ksJ7CrRM/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/td4ksJ7CrRM"
-  },
-  {
-   "videoId": "DrMw8fOxTGk",
-   "title": "I Ate At Every Country’s Best Restaurant",
-   "channel": "Nick DiGiovanni",
-   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
-   "handle": "@NickDiGiovanni",
-   "published": "2026-11-28T17:00:11+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/DrMw8fOxTGk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/DrMw8fOxTGk"
   },
   {
    "videoId": "RQ5LAvNKGrE",
