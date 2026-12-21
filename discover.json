@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:59:17.990Z",
+ "generatedAt": "2026-12-21T01:43:52.471Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -23,6 +23,16 @@
  "embedBlocked": 0,
  "items": [
   {
+   "videoId": "TGrwS2JdaRg",
+   "title": "🔴 LIVE! - INFINITE 15+ WIN STREAK in FORTNITE!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-20T23:44:12+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/TGrwS2JdaRg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/TGrwS2JdaRg"
+  },
+  {
    "videoId": "oNF5ZPnClUA",
    "title": "I Cooked Against Gordon Ramsay",
    "channel": "Nick DiGiovanni",
@@ -34,7 +44,7 @@
   },
   {
    "videoId": "m3l3JoTJdik",
-   "title": "We Searched a Sunken WWII Ship for the Lost Amber Room | Full Documentary | Nat Geo",
+   "title": "The Forgotten WWII Wreck That May Hold the Amber Room | Full Documentary",
    "channel": "National Geographic",
    "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
    "handle": "@NatGeo",
@@ -551,16 +561,6 @@
    "published": "2026-12-15T09:12:21+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/38bteDevR5c/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/38bteDevR5c"
-  },
-  {
-   "videoId": "_x60WaryjVU",
-   "title": "🔴 LIVE! MEETING THE AVENGERS at DOOMSDAY PREMIERE!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-15T03:01:28+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/_x60WaryjVU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/_x60WaryjVU"
   },
   {
    "videoId": "AIwxTRXPQHE",
