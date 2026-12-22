@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:16:27.390Z",
+ "generatedAt": "2026-12-22T19:08:43.239Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,36 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "VsuJ_HCfFUQ",
+   "title": "Space Out: NASA's Roman Space Telescope",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-22T15:02:17+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/VsuJ_HCfFUQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/VsuJ_HCfFUQ"
+  },
+  {
+   "videoId": "-fEaRPQXseU",
+   "title": "Perfect Slice Challenge (ft. Santa)",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-22T14:01:02+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/-fEaRPQXseU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/-fEaRPQXseU"
+  },
+  {
+   "videoId": "4S7FO2VLn30",
+   "title": "Helldivers 2 x Dune - Building Otherworldly Weapons | PS5 & PC Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-22T13:00:15+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/4S7FO2VLn30/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/4S7FO2VLn30"
+  },
   {
    "videoId": "jmVhKY1ubrc",
    "title": "🔴 LIVE! - INFINITE 21+ WIN STREAK in FORTNITE!",
@@ -341,16 +371,6 @@
    "published": "2026-12-19T02:11:29+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/565uU9YEP18"
-  },
-  {
-   "videoId": "DSXsK8rLpRA",
-   "title": "Dimensionals - Launch Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-18T23:00:32+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/DSXsK8rLpRA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/DSXsK8rLpRA"
   },
   {
    "videoId": "Ot1dzVRdrNA",
@@ -833,16 +853,6 @@
    "url": "https://www.youtube.com/shorts/sdqmf-ZuWJ4"
   },
   {
-   "videoId": "SQTddosKEa8",
-   "title": "Construction site fail 😱",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-07T15:04:45+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/SQTddosKEa8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/SQTddosKEa8"
-  },
-  {
    "videoId": "YJ6MBae2ODE",
    "title": "GTA 6 Without Breaking Any Laws!",
    "channel": "MrBeast Gaming",
@@ -861,16 +871,6 @@
    "published": "2026-12-03T14:00:00+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/td4ksJ7CrRM/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/td4ksJ7CrRM"
-  },
-  {
-   "videoId": "DrMw8fOxTGk",
-   "title": "I Ate At Every Country’s Best Restaurant",
-   "channel": "Nick DiGiovanni",
-   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
-   "handle": "@NickDiGiovanni",
-   "published": "2026-11-28T17:00:11+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/DrMw8fOxTGk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/DrMw8fOxTGk"
   },
   {
    "videoId": "RQ5LAvNKGrE",
