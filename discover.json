@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T19:02:24.827Z",
+ "generatedAt": "2026-12-22T01:21:17.111Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,36 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "jmVhKY1ubrc",
+   "title": "🔴 LIVE! - INFINITE 16+ WIN STREAK in FORTNITE!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-22T00:50:55+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jmVhKY1ubrc/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/jmVhKY1ubrc"
+  },
+  {
+   "videoId": "KAFogq7O1zU",
+   "title": "My First Reaction to the EXODUS Demo #ad",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-21T23:27:32+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/KAFogq7O1zU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/KAFogq7O1zU"
+  },
+  {
+   "videoId": "_9Jn2j6tcO0",
+   "title": "Santa IS Real",
+   "channel": "Marques Brownlee",
+   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+   "handle": "@MKBHD",
+   "published": "2026-12-21T22:27:23+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/_9Jn2j6tcO0"
+  },
   {
    "videoId": "qwL3u2PcwuA",
    "title": "NASA's Mission Control of the Future",
@@ -161,16 +191,6 @@
    "published": "2026-12-20T14:00:33+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/m3l3JoTJdik/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/m3l3JoTJdik"
-  },
-  {
-   "videoId": "oNF5ZPnClUA",
-   "title": "I Cooked Against Gordon Ramsay",
-   "channel": "Nick DiGiovanni",
-   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
-   "handle": "@NickDiGiovanni",
-   "published": "2026-12-20T14:00:33+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/oNF5ZPnClUA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/oNF5ZPnClUA"
   },
   {
    "videoId": "y4LLaJhACmY",
@@ -553,16 +573,6 @@
    "url": "https://www.youtube.com/shorts/XtfgDLo_XqY"
   },
   {
-   "videoId": "jxSx7_XEFEw",
-   "title": "🔴 LIVE! - ACTIVATING *PIRATE TOKEN* COUNTDOWN in FORTNITE!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-16T05:36:49+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/jxSx7_XEFEw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/jxSx7_XEFEw"
-  },
-  {
    "videoId": "RHxSo_2jh-U",
    "title": "Best Of The Internet (2026)",
    "channel": "Daily Dose Of Internet",
@@ -571,16 +581,6 @@
    "published": "2026-12-15T20:30:24+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/RHxSo_2jh-U/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/RHxSo_2jh-U"
-  },
-  {
-   "videoId": "JzAc6mMDB14",
-   "title": "I Breached the MAX SECURITY Prison in GTA 6!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-15T15:00:27+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/JzAc6mMDB14/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/JzAc6mMDB14"
   },
   {
    "videoId": "D8Cq6mFNfBs",
@@ -843,16 +843,6 @@
    "url": "https://www.youtube.com/shorts/SQTddosKEa8"
   },
   {
-   "videoId": "m4sSThxGQL4",
-   "title": "Is Motorola... Back?",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-06T20:48:09+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/m4sSThxGQL4"
-  },
-  {
    "videoId": "YJ6MBae2ODE",
    "title": "GTA 6 Without Breaking Any Laws!",
    "channel": "MrBeast Gaming",
@@ -871,6 +861,16 @@
    "published": "2026-12-03T14:00:00+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/td4ksJ7CrRM/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/td4ksJ7CrRM"
+  },
+  {
+   "videoId": "DrMw8fOxTGk",
+   "title": "I Ate At Every Country’s Best Restaurant",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-11-28T17:00:11+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DrMw8fOxTGk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/DrMw8fOxTGk"
   },
   {
    "videoId": "RQ5LAvNKGrE",
