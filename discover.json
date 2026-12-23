@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:08:43.239Z",
+ "generatedAt": "2026-12-23T01:23:28.139Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,36 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "tNoOTtb_GiE",
+   "title": "Wildest Menu Item Ever",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-22T20:30:26+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/tNoOTtb_GiE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/tNoOTtb_GiE"
+  },
+  {
+   "videoId": "rboninyLdiU",
+   "title": "Overnight In Abandoned Theme Parks",
+   "channel": "Airrack",
+   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
+   "handle": "@airrack",
+   "published": "2026-12-22T19:07:42+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/rboninyLdiU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/rboninyLdiU"
+  },
+  {
+   "videoId": "blvm-NcYuoA",
+   "title": "NASA: Best of 2026",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-22T18:50:34+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/blvm-NcYuoA/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/blvm-NcYuoA"
+  },
   {
    "videoId": "VsuJ_HCfFUQ",
    "title": "Space Out: NASA's Roman Space Telescope",
@@ -823,16 +853,6 @@
    "url": "https://www.youtube.com/shorts/E-LHnS-93Do"
   },
   {
-   "videoId": "B8BgMHfgxqE",
-   "title": "His Barber Used Car Wax",
-   "channel": "Daily Dose Of Internet",
-   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
-   "handle": "@DailyDoseOfInternet",
-   "published": "2026-12-08T21:00:09+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/B8BgMHfgxqE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/B8BgMHfgxqE"
-  },
-  {
    "videoId": "CooEpCL6LTI",
    "title": "Vulture Stalks Paraglider 🎬 Benjamin Kellett #GoPro",
    "channel": "GoPro",
@@ -841,16 +861,6 @@
    "published": "2026-12-07T22:10:30+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/CooEpCL6LTI/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/CooEpCL6LTI"
-  },
-  {
-   "videoId": "sdqmf-ZuWJ4",
-   "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-07T21:20:28+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/sdqmf-ZuWJ4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/sdqmf-ZuWJ4"
   },
   {
    "videoId": "YJ6MBae2ODE",
@@ -911,16 +921,6 @@
    "published": "2026-10-25T17:54:41+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/6L3PaK3ZafY/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/6L3PaK3ZafY"
-  },
-  {
-   "videoId": "_LHh3BS9Xx4",
-   "title": "I Hid In MrBeast's Grocery Store",
-   "channel": "Airrack",
-   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
-   "handle": "@airrack",
-   "published": "2026-10-04T15:44:46+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/_LHh3BS9Xx4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/_LHh3BS9Xx4"
   }
  ]
 }
