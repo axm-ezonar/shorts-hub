@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T01:20:37.581Z",
+ "generatedAt": "2026-12-24T13:15:14.744Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -23,6 +23,26 @@
  "embedBlocked": 0,
  "items": [
   {
+   "videoId": "eHlQHJFM7RA",
+   "title": "🔴 LIVE! - MY BIGGEST ANNOUNCEMENT EVER!!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-24T09:36:17+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/eHlQHJFM7RA/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/eHlQHJFM7RA"
+  },
+  {
+   "videoId": "M8mO5bCpHDk",
+   "title": "Gifts Delivered 🤝 Fast Exit",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-24T08:00:12+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/M8mO5bCpHDk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/M8mO5bCpHDk"
+  },
+  {
    "videoId": "Wv1hXdUHyRQ",
    "title": "How to Cave Dive",
    "channel": "Zach King",
@@ -41,16 +61,6 @@
    "published": "2026-12-23T23:04:18+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/TX6iEBbn3eM/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/TX6iEBbn3eM"
-  },
-  {
-   "videoId": "eHlQHJFM7RA",
-   "title": "🔴 LIVE! - MY BIGGEST ANNOUNCEMENT EVER!!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-23T22:04:31+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/eHlQHJFM7RA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/eHlQHJFM7RA"
   },
   {
    "videoId": "UuPoIBXOttw",
@@ -671,16 +681,6 @@
    "published": "2026-12-16T15:22:39+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/QkTo6TBFAMA/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/QkTo6TBFAMA"
-  },
-  {
-   "videoId": "XtfgDLo_XqY",
-   "title": "The Most Seamless Bike Swap 👏",
-   "channel": "Red Bull",
-   "channelId": "UCblfuW_4rakIf2h6aqANefA",
-   "handle": "@RedBull",
-   "published": "2026-12-16T08:35:05+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/XtfgDLo_XqY/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/XtfgDLo_XqY"
   },
   {
    "videoId": "RHxSo_2jh-U",
