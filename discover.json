@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:15:14.744Z",
+ "generatedAt": "2026-12-24T19:00:45.183Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,36 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "aifmSYL7v8M",
+   "title": "POV: you’re a magician",
+   "channel": "Zach King",
+   "channelId": "UCq8DICunczvLuJJq414110A",
+   "handle": "@ZachKing",
+   "published": "2026-12-24T15:23:42+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aifmSYL7v8M/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/aifmSYL7v8M"
+  },
+  {
+   "videoId": "9EcrNJ3J2Wo",
+   "title": "Ratatouille Restaurant",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-24T14:00:19+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9EcrNJ3J2Wo/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/9EcrNJ3J2Wo"
+  },
+  {
+   "videoId": "CHFkH3g88G0",
+   "title": "The Pompeii Rescue Mission No One Remembers (w/ Tom Hiddleston) | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-24T14:00:11+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/CHFkH3g88G0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/CHFkH3g88G0"
+  },
   {
    "videoId": "eHlQHJFM7RA",
    "title": "🔴 LIVE! - MY BIGGEST ANNOUNCEMENT EVER!!",
@@ -653,16 +683,6 @@
    "url": "https://www.youtube.com/shorts/FKPw0JcmFrE"
   },
   {
-   "videoId": "yONdBw2PLZo",
-   "title": "Paid content for @VisitAbuDhabiChannel",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-16T17:00:18+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/yONdBw2PLZo/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/yONdBw2PLZo"
-  },
-  {
    "videoId": "hUYP14z7zOQ",
    "title": "I Recreated Video Games in Real Life",
    "channel": "MrBeast",
@@ -831,26 +851,6 @@
    "published": "2026-12-10T18:45:59+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/aR-FiR0kMeQ"
-  },
-  {
-   "videoId": "AbWPC9wN-VU",
-   "title": "Inside the couch rooms",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-10T10:32:02+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/AbWPC9wN-VU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/AbWPC9wN-VU"
-  },
-  {
-   "videoId": "zWJG0_u9ClU",
-   "title": "Driving Mission Impact in Government With Accelerated Computing",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-10T00:36:20+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/zWJG0_u9ClU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/zWJG0_u9ClU"
   },
   {
    "videoId": "CooEpCL6LTI",
