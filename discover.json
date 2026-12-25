@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:00:45.183Z",
+ "generatedAt": "2026-12-25T01:21:41.281Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,46 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "nIjaRsRD6BU",
+   "title": "🔴 LIVE! - COOKING WITH TYPICAL GAMER and SAMARA REDWAY! (IRL STREAM)",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-24T22:28:22+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/nIjaRsRD6BU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/nIjaRsRD6BU"
+  },
+  {
+   "videoId": "1wTIXfPEq1M",
+   "title": "Grandma Traumatized by Party Trick",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-24T20:30:31+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/1wTIXfPEq1M/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/1wTIXfPEq1M"
+  },
+  {
+   "videoId": "Yixqo-wkDd4",
+   "title": "ILL - Happy Holidays | PS5 Games",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-24T19:45:39+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Yixqo-wkDd4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Yixqo-wkDd4"
+  },
+  {
+   "videoId": "0ZozwjqRTt4",
+   "title": "U.S. Spacewalk 102",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-24T19:30:43+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/0ZozwjqRTt4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/0ZozwjqRTt4"
+  },
   {
    "videoId": "aifmSYL7v8M",
    "title": "POV: you’re a magician",
@@ -121,16 +161,6 @@
    "published": "2026-12-23T19:38:01+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/dQ9NDe3BaEk/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/dQ9NDe3BaEk"
-  },
-  {
-   "videoId": "0ZozwjqRTt4",
-   "title": "U.S. Spacewalk 102",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-23T15:41:21+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/0ZozwjqRTt4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/0ZozwjqRTt4"
   },
   {
    "videoId": "e0IrXveJeZA",
@@ -393,16 +423,6 @@
    "url": "https://www.youtube.com/shorts/Yahr-jN2vI8"
   },
   {
-   "videoId": "xnBhEvK_gvQ",
-   "title": "CarX Drift Racing Online 2 - Release Date Announcement | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-21T13:00:39+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/xnBhEvK_gvQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/xnBhEvK_gvQ"
-  },
-  {
    "videoId": "Ao5oRcZggls",
    "title": "Trust Levels Off The Charts 📈",
    "channel": "Red Bull",
@@ -551,16 +571,6 @@
    "published": "2026-12-18T15:08:00+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/Ot1dzVRdrNA/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/Ot1dzVRdrNA"
-  },
-  {
-   "videoId": "TvVx0-ReXYk",
-   "title": "GTA 6 FULL MOVIE with Typical Gamer!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-18T15:00:37+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/TvVx0-ReXYk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/TvVx0-ReXYk"
   },
   {
    "videoId": "BHmIUtDT9Es",
@@ -841,16 +851,6 @@
    "published": "2026-12-10T20:30:17+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/RJfesM3-n18/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/RJfesM3-n18"
-  },
-  {
-   "videoId": "aR-FiR0kMeQ",
-   "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-10T18:45:59+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/aR-FiR0kMeQ"
   },
   {
    "videoId": "CooEpCL6LTI",
