@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:06:19.902Z",
+ "generatedAt": "2026-12-25T18:58:46.337Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,46 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "Nl7w9-G4UFo",
+   "title": "Happy holidays! 🎄",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-25T17:34:27+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/Nl7w9-G4UFo/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Nl7w9-G4UFo"
+  },
+  {
+   "videoId": "tDp1uqfOTEw",
+   "title": "Why is Arctic ice so blue? 🥶",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-25T17:00:39+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/tDp1uqfOTEw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/tDp1uqfOTEw"
+  },
+  {
+   "videoId": "XYtyV8ANysA",
+   "title": "HAPPY HOLIDAYS FROM THE AU TEAM!",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-25T14:00:14+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/XYtyV8ANysA/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/XYtyV8ANysA"
+  },
+  {
+   "videoId": "QRZKSq9j8ys",
+   "title": "2004 Boxing Day Tsunami Disaster (Minute by Minute) | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-25T14:00:03+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/QRZKSq9j8ys/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/QRZKSq9j8ys"
+  },
   {
    "videoId": "EJIGMlkK4C0",
    "title": "Only ONE Doors Is Real 👀",
@@ -413,16 +453,6 @@
    "url": "https://www.youtube.com/shorts/sxicv91axjg"
   },
   {
-   "videoId": "VRMTEPDWgBE",
-   "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - PS5 Mods Community Spotlight | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-21T15:00:13+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/VRMTEPDWgBE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/VRMTEPDWgBE"
-  },
-  {
    "videoId": "Yahr-jN2vI8",
    "title": "Gnarly Headbang Trend",
    "channel": "Alan's Universe",
@@ -643,26 +673,6 @@
    "url": "https://www.youtube.com/shorts/eWpr7qU8hJs"
   },
   {
-   "videoId": "5sI0GF9YvW4",
-   "title": "Scientists Found Fish Getting High At The Bottom of Antarctica. Ocean Unknown Ep 2 out now!",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-17T17:00:02+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/5sI0GF9YvW4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/5sI0GF9YvW4"
-  },
-  {
-   "videoId": "4pHL1gKEbjU",
-   "title": "Will Smith Gets Schooled by Desert Survival Experts | National Geographic",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-17T14:00:30+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/4pHL1gKEbjU"
-  },
-  {
    "videoId": "OQqZc8jLkHg",
    "title": "Build it before you build it. ✈️",
    "channel": "NVIDIA",
@@ -811,16 +821,6 @@
    "published": "2026-12-12T14:00:23+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/yYiZ8Skh-W8/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/yYiZ8Skh-W8"
-  },
-  {
-   "videoId": "w32ACo-P_pQ",
-   "title": "I’m the Bodyguard of a Billionaire Girl | Alan’s Universe",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-12T14:00:06+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/w32ACo-P_pQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/w32ACo-P_pQ"
   },
   {
    "videoId": "UbFxwXOqi9Y",
