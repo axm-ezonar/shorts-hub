@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T07:14:22.555Z",
+ "generatedAt": "2026-12-26T13:00:39.700Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -18,20 +18,20 @@
   "NASA",
   "National Geographic"
  ],
- "itemCount": 48,
- "failures": [
-  "MrBeast: HTTP 503",
-  "Alan's Universe: HTTP 503",
-  "Nick DiGiovanni: HTTP 503",
-  "Daily Dose Of Internet: HTTP 503",
-  "Airrack: HTTP 503",
-  "Typical Gamer: HTTP 503",
-  "Red Bull: HTTP 503",
-  "GoPro: HTTP 503",
-  "National Geographic: HTTP 503"
- ],
+ "itemCount": 90,
+ "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "Cz0KCGOTceE",
+   "title": "Not Your Normal Pickup 👀",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-26T08:00:15+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/Cz0KCGOTceE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Cz0KCGOTceE"
+  },
   {
    "videoId": "Nl7w9-G4UFo",
    "title": "Happy holidays! 🎄",
@@ -41,6 +41,66 @@
    "published": "2026-12-25T17:34:27+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/Nl7w9-G4UFo/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/Nl7w9-G4UFo"
+  },
+  {
+   "videoId": "tDp1uqfOTEw",
+   "title": "Why is Arctic ice so blue? 🥶",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-25T17:00:39+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/tDp1uqfOTEw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/tDp1uqfOTEw"
+  },
+  {
+   "videoId": "XYtyV8ANysA",
+   "title": "HAPPY HOLIDAYS FROM THE AU TEAM!",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-25T14:00:14+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/XYtyV8ANysA/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/XYtyV8ANysA"
+  },
+  {
+   "videoId": "QRZKSq9j8ys",
+   "title": "2004 Boxing Day Tsunami Disaster (Minute by Minute) | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-25T14:00:03+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/QRZKSq9j8ys/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/QRZKSq9j8ys"
+  },
+  {
+   "videoId": "EJIGMlkK4C0",
+   "title": "Only ONE Doors Is Real 👀",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-25T08:00:24+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/EJIGMlkK4C0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/EJIGMlkK4C0"
+  },
+  {
+   "videoId": "nIjaRsRD6BU",
+   "title": "🔴 LIVE! - COOKING WITH TYPICAL GAMER and SAMARA REDWAY! (IRL STREAM)",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-25T04:15:18+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/nIjaRsRD6BU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/nIjaRsRD6BU"
+  },
+  {
+   "videoId": "1wTIXfPEq1M",
+   "title": "Grandma Traumatized by Party Trick",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-24T20:30:31+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/1wTIXfPEq1M/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/1wTIXfPEq1M"
   },
   {
    "videoId": "Yixqo-wkDd4",
@@ -73,6 +133,46 @@
    "url": "https://www.youtube.com/shorts/aifmSYL7v8M"
   },
   {
+   "videoId": "9EcrNJ3J2Wo",
+   "title": "Ratatouille Restaurant",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-24T14:00:19+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9EcrNJ3J2Wo/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/9EcrNJ3J2Wo"
+  },
+  {
+   "videoId": "CHFkH3g88G0",
+   "title": "The Pompeii Rescue Mission No One Remembers (w/ Tom Hiddleston) | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-24T14:00:11+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/CHFkH3g88G0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/CHFkH3g88G0"
+  },
+  {
+   "videoId": "eHlQHJFM7RA",
+   "title": "🔴 LIVE! - MY BIGGEST ANNOUNCEMENT EVER!!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-24T09:36:17+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/eHlQHJFM7RA/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/eHlQHJFM7RA"
+  },
+  {
+   "videoId": "M8mO5bCpHDk",
+   "title": "Gifts Delivered 🤝 Fast Exit",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-24T08:00:12+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/M8mO5bCpHDk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/M8mO5bCpHDk"
+  },
+  {
    "videoId": "Wv1hXdUHyRQ",
    "title": "How to Cave Dive",
    "channel": "Zach King",
@@ -81,6 +181,16 @@
    "published": "2026-12-24T00:26:36+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/Wv1hXdUHyRQ/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/Wv1hXdUHyRQ"
+  },
+  {
+   "videoId": "TX6iEBbn3eM",
+   "title": "My BIGGEST ANNOUNCEMENT EVER! JOIN THE LIVE STREAM NOW!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-23T23:04:18+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/TX6iEBbn3eM/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/TX6iEBbn3eM"
   },
   {
    "videoId": "UuPoIBXOttw",
@@ -133,6 +243,26 @@
    "url": "https://www.youtube.com/shorts/7LRSCOSILM8"
   },
   {
+   "videoId": "NhM-Y89s8yo",
+   "title": "We thought we knew how galaxies formed—until the James Webb Space Telescope revealed we were wrong.",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-23T14:00:25+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/NhM-Y89s8yo/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/NhM-Y89s8yo"
+  },
+  {
+   "videoId": "dam28J_Eg00",
+   "title": "Guess Who’s Recording! 🎄",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-23T14:00:22+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/dam28J_Eg00/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/dam28J_Eg00"
+  },
+  {
    "videoId": "YnWsbMe7byw",
    "title": "Afterzero - The Last Drive Gameplay Trailer | PS5 Games",
    "channel": "PlayStation",
@@ -141,6 +271,46 @@
    "published": "2026-12-23T13:15:07+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/YnWsbMe7byw/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/YnWsbMe7byw"
+  },
+  {
+   "videoId": "WY4dN_RJh-8",
+   "title": "🔴 LIVE! - INFINITE WIN STREAK 45+ in FORTNITE! (NEVER LOSING)",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-23T09:25:41+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/WY4dN_RJh-8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/WY4dN_RJh-8"
+  },
+  {
+   "videoId": "h2vaPKpQZxI",
+   "title": "Mid-Flight Refuel 😮‍💨",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-23T08:00:27+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/h2vaPKpQZxI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/h2vaPKpQZxI"
+  },
+  {
+   "videoId": "tNoOTtb_GiE",
+   "title": "Wildest Menu Item Ever",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-22T20:30:26+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/tNoOTtb_GiE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/tNoOTtb_GiE"
+  },
+  {
+   "videoId": "rboninyLdiU",
+   "title": "Overnight In Abandoned Theme Parks",
+   "channel": "Airrack",
+   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
+   "handle": "@airrack",
+   "published": "2026-12-22T19:07:42+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/rboninyLdiU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/rboninyLdiU"
   },
   {
    "videoId": "blvm-NcYuoA",
@@ -163,6 +333,16 @@
    "url": "https://www.youtube.com/shorts/VsuJ_HCfFUQ"
   },
   {
+   "videoId": "-fEaRPQXseU",
+   "title": "Perfect Slice Challenge (ft. Santa)",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-22T14:01:02+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/-fEaRPQXseU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/-fEaRPQXseU"
+  },
+  {
    "videoId": "4S7FO2VLn30",
    "title": "Helldivers 2 x Dune - Building Otherworldly Weapons | PS5 & PC Games",
    "channel": "PlayStation",
@@ -171,6 +351,36 @@
    "published": "2026-12-22T13:00:15+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/4S7FO2VLn30/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/4S7FO2VLn30"
+  },
+  {
+   "videoId": "jmVhKY1ubrc",
+   "title": "🔴 LIVE! - INFINITE 21+ WIN STREAK in FORTNITE!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-22T10:00:09+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jmVhKY1ubrc/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/jmVhKY1ubrc"
+  },
+  {
+   "videoId": "KdZT55WT9yU",
+   "title": "This Building Is A Skate Ramp 🛹",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-22T08:00:31+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/KdZT55WT9yU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/KdZT55WT9yU"
+  },
+  {
+   "videoId": "KAFogq7O1zU",
+   "title": "My First Reaction to the EXODUS Demo #ad",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-21T23:27:32+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/KAFogq7O1zU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/KAFogq7O1zU"
   },
   {
    "videoId": "_9Jn2j6tcO0",
@@ -243,6 +453,106 @@
    "url": "https://www.youtube.com/shorts/FcVn_x53ujo"
   },
   {
+   "videoId": "sxicv91axjg",
+   "title": "Paid content for @VisitQatar",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-21T15:30:39+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/sxicv91axjg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/sxicv91axjg"
+  },
+  {
+   "videoId": "Yahr-jN2vI8",
+   "title": "Gnarly Headbang Trend",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-21T14:00:20+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Yahr-jN2vI8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Yahr-jN2vI8"
+  },
+  {
+   "videoId": "Ao5oRcZggls",
+   "title": "Trust Levels Off The Charts 📈",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-21T08:00:13+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Ao5oRcZggls/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Ao5oRcZggls"
+  },
+  {
+   "videoId": "TGrwS2JdaRg",
+   "title": "🔴 LIVE! - INFINITE 15+ WIN STREAK in FORTNITE!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-20T23:44:12+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/TGrwS2JdaRg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/TGrwS2JdaRg"
+  },
+  {
+   "videoId": "m3l3JoTJdik",
+   "title": "The Forgotten WWII Wreck That May Hold the Amber Room | Full Documentary",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-20T14:00:33+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/m3l3JoTJdik/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/m3l3JoTJdik"
+  },
+  {
+   "videoId": "y4LLaJhACmY",
+   "title": "Surely That's Not Possible 😏",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-20T08:00:32+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/y4LLaJhACmY/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/y4LLaJhACmY"
+  },
+  {
+   "videoId": "OYVJoKksz8g",
+   "title": "🔴 LIVE! - PLAYING WITH PETERBOT in FORTNITE!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-20T02:25:57+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OYVJoKksz8g/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/OYVJoKksz8g"
+  },
+  {
+   "videoId": "_FPPs7FnjPY",
+   "title": "Never Buy Scissors From Temu",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-19T20:30:31+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/_FPPs7FnjPY/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/_FPPs7FnjPY"
+  },
+  {
+   "videoId": "weAb6lw617k",
+   "title": "I Cooked Against Gordon Ramsay",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-19T17:00:21+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/weAb6lw617k/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/weAb6lw617k"
+  },
+  {
+   "videoId": "_ZUqEla8nko",
+   "title": "Guess The Flag",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-19T17:00:17+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/_ZUqEla8nko/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/_ZUqEla8nko"
+  },
+  {
    "videoId": "LSKR1NUtAM4",
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
@@ -263,6 +573,36 @@
    "url": "https://www.youtube.com/shorts/Zos0Yw-KlnM"
   },
   {
+   "videoId": "Ep6I5qNaJ5U",
+   "title": "Powder Skiing at Night 🎬 Nikolai Schirmer #GoPro",
+   "channel": "GoPro",
+   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
+   "handle": "@GoPro",
+   "published": "2026-12-19T14:00:16+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Ep6I5qNaJ5U/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Ep6I5qNaJ5U"
+  },
+  {
+   "videoId": "89VT2fQhVIw",
+   "title": "How a Texas Football Player Became A Cartel Boss in Mexico",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-19T14:00:02+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/89VT2fQhVIw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/89VT2fQhVIw"
+  },
+  {
+   "videoId": "J2NeNC-PO7I",
+   "title": "No Room For Error 🙅‍♂️",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2026-12-19T08:00:21+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/J2NeNC-PO7I/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/J2NeNC-PO7I"
+  },
+  {
    "videoId": "565uU9YEP18",
    "title": "I'm Sorry for Starting This",
    "channel": "Marques Brownlee",
@@ -281,6 +621,56 @@
    "published": "2026-12-18T15:08:00+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/Ot1dzVRdrNA/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/Ot1dzVRdrNA"
+  },
+  {
+   "videoId": "BHmIUtDT9Es",
+   "title": "Secret Christmas Cookies",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-18T14:00:19+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/BHmIUtDT9Es/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/BHmIUtDT9Es"
+  },
+  {
+   "videoId": "9786pKu8nh8",
+   "title": "Doctor Strange vs. Black Widow: Who Survives Bear Grylls Better? | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-18T14:00:12+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9786pKu8nh8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/9786pKu8nh8"
+  },
+  {
+   "videoId": "SEWFgav7ULw",
+   "title": "Bicep Heart Trend! 💪",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-18T14:00:11+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/SEWFgav7ULw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/SEWFgav7ULw"
+  },
+  {
+   "videoId": "DCrWodpBgqQ",
+   "title": "He Let Karma Take Control",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-17T20:30:10+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DCrWodpBgqQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/DCrWodpBgqQ"
+  },
+  {
+   "videoId": "eWpr7qU8hJs",
+   "title": "Beast Games: Season 3",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-17T17:00:02+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/eWpr7qU8hJs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/eWpr7qU8hJs"
   },
   {
    "videoId": "OQqZc8jLkHg",
@@ -313,6 +703,16 @@
    "url": "https://www.youtube.com/shorts/FKPw0JcmFrE"
   },
   {
+   "videoId": "hUYP14z7zOQ",
+   "title": "I Recreated Video Games in Real Life",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-16T17:00:07+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/hUYP14z7zOQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/hUYP14z7zOQ"
+  },
+  {
    "videoId": "QkTo6TBFAMA",
    "title": "Not again!?",
    "channel": "Zach King",
@@ -323,6 +723,46 @@
    "url": "https://www.youtube.com/shorts/QkTo6TBFAMA"
   },
   {
+   "videoId": "RHxSo_2jh-U",
+   "title": "Best Of The Internet (2026)",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-15T20:30:24+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/RHxSo_2jh-U/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/RHxSo_2jh-U"
+  },
+  {
+   "videoId": "D8Cq6mFNfBs",
+   "title": "Everything I Ate In 2026",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-15T14:00:28+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/D8Cq6mFNfBs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/D8Cq6mFNfBs"
+  },
+  {
+   "videoId": "R7e5xwOeeAw",
+   "title": "Outfit Swap!",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-15T14:00:27+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/R7e5xwOeeAw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/R7e5xwOeeAw"
+  },
+  {
+   "videoId": "AIwxTRXPQHE",
+   "title": "Who Has the Best Rich Person Laugh? 🤑",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-14T14:00:08+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/AIwxTRXPQHE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/AIwxTRXPQHE"
+  },
+  {
    "videoId": "8sHkSNDPHzw",
    "title": "Worlds Record Gingerbread house 🎄",
    "channel": "Zach King",
@@ -331,6 +771,56 @@
    "published": "2026-12-13T16:25:57+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/8sHkSNDPHzw/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/8sHkSNDPHzw"
+  },
+  {
+   "videoId": "yvIh7RPI3Os",
+   "title": "The Disney Twirl ✨",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-13T14:00:13+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/yvIh7RPI3Os/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/yvIh7RPI3Os"
+  },
+  {
+   "videoId": "145pvpbBmD8",
+   "title": "Unluckiest Parking Spot Ever",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-12T21:00:37+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/145pvpbBmD8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/145pvpbBmD8"
+  },
+  {
+   "videoId": "pFWvGjPg9Us",
+   "title": "Can You Cut It Perfectly in Half?",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-12T17:00:04+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/pFWvGjPg9Us/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/pFWvGjPg9Us"
+  },
+  {
+   "videoId": "KAjrkAa7qK4",
+   "title": "I Protected a Billionaire’s Daughter",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-12T14:30:36+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/KAjrkAa7qK4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/KAjrkAa7qK4"
+  },
+  {
+   "videoId": "yYiZ8Skh-W8",
+   "title": "GoPro: Best of 2026",
+   "channel": "GoPro",
+   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
+   "handle": "@GoPro",
+   "published": "2026-12-12T14:00:23+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/yYiZ8Skh-W8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/yYiZ8Skh-W8"
   },
   {
    "videoId": "UbFxwXOqi9Y",
@@ -353,84 +843,24 @@
    "url": "https://www.youtube.com/shorts/w1LhN89ZN2I"
   },
   {
-   "videoId": "aR-FiR0kMeQ",
-   "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-10T18:45:59+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/aR-FiR0kMeQ"
+   "videoId": "RJfesM3-n18",
+   "title": "The Most Embarrassing 911 Call Ever",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-10T20:30:17+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/RJfesM3-n18/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/RJfesM3-n18"
   },
   {
-   "videoId": "AbWPC9wN-VU",
-   "title": "Inside the couch rooms",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-10T10:32:02+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/AbWPC9wN-VU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/AbWPC9wN-VU"
-  },
-  {
-   "videoId": "zWJG0_u9ClU",
-   "title": "Driving Mission Impact in Government With Accelerated Computing",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-10T00:36:20+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/zWJG0_u9ClU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/zWJG0_u9ClU"
-  },
-  {
-   "videoId": "7af1WflDD2U",
-   "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-09T22:18:23+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/7af1WflDD2U/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/7af1WflDD2U"
-  },
-  {
-   "videoId": "-bVgfKB3t-g",
-   "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-09T20:36:14+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/-bVgfKB3t-g/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/-bVgfKB3t-g"
-  },
-  {
-   "videoId": "E-LHnS-93Do",
-   "title": "10Gbps!",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-09T19:40:07+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/E-LHnS-93Do"
-  },
-  {
-   "videoId": "SQTddosKEa8",
-   "title": "Construction site fail 😱",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-07T15:04:45+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/SQTddosKEa8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/SQTddosKEa8"
-  },
-  {
-   "videoId": "m4sSThxGQL4",
-   "title": "Is Motorola... Back?",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-06T20:48:09+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/m4sSThxGQL4"
+   "videoId": "CooEpCL6LTI",
+   "title": "Vulture Stalks Paraglider 🎬 Benjamin Kellett #GoPro",
+   "channel": "GoPro",
+   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
+   "handle": "@GoPro",
+   "published": "2026-12-07T22:10:30+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/CooEpCL6LTI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/CooEpCL6LTI"
   },
   {
    "videoId": "YJ6MBae2ODE",
@@ -443,24 +873,24 @@
    "url": "https://www.youtube.com/shorts/YJ6MBae2ODE"
   },
   {
-   "videoId": "0PFOp-3L1mE",
-   "title": "YouTube Recap 2026 #YouTubePartner",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-01T15:13:28+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/0PFOp-3L1mE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/0PFOp-3L1mE"
+   "videoId": "td4ksJ7CrRM",
+   "title": "Mini Alaskan Spine 🎬 Adria Millan #GoPro",
+   "channel": "GoPro",
+   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
+   "handle": "@GoPro",
+   "published": "2026-12-03T14:00:00+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/td4ksJ7CrRM/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/td4ksJ7CrRM"
   },
   {
-   "videoId": "ZvqYNSnsIDY",
-   "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-11-27T18:06:02+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/ZvqYNSnsIDY/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/ZvqYNSnsIDY"
+   "videoId": "RQ5LAvNKGrE",
+   "title": "I Cheated Until The Theme Park Banned Me",
+   "channel": "Airrack",
+   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
+   "handle": "@airrack",
+   "published": "2026-11-26T16:10:38+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/RQ5LAvNKGrE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/RQ5LAvNKGrE"
   },
   {
    "videoId": "bpHpXic_LOQ",
@@ -473,44 +903,24 @@
    "url": "https://www.youtube.com/shorts/bpHpXic_LOQ"
   },
   {
-   "videoId": "Ra6sNe8s2Hc",
-   "title": "If You Steal a Car in GTA 6, I’ll Pay For It!",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-11-21T20:45:16+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/Ra6sNe8s2Hc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Ra6sNe8s2Hc"
+   "videoId": "iYZ77j7v4GM",
+   "title": "Secretly Working At 7-11 Until I Get Fired",
+   "channel": "Airrack",
+   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
+   "handle": "@airrack",
+   "published": "2026-11-01T16:26:37+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/iYZ77j7v4GM/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/iYZ77j7v4GM"
   },
   {
-   "videoId": "XUTsngATFUk",
-   "title": "$1 v $1,000,000 Car In GTA 6",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-11-21T00:00:01+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/XUTsngATFUk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/XUTsngATFUk"
-  },
-  {
-   "videoId": "QQV-0OUGxGs",
-   "title": "Whatever You Steal in GTA 6, You Keep!",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-11-20T20:43:18+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/QQV-0OUGxGs/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/QQV-0OUGxGs"
-  },
-  {
-   "videoId": "nPA55csY5us",
-   "title": "How Long Can You Survive 6 Stars In GTA 6?",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-11-19T21:00:28+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/nPA55csY5us/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/nPA55csY5us"
+   "videoId": "6L3PaK3ZafY",
+   "title": "I Faked A Driverless Uber",
+   "channel": "Airrack",
+   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
+   "handle": "@airrack",
+   "published": "2026-10-25T17:54:41+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/6L3PaK3ZafY/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/6L3PaK3ZafY"
   }
  ]
 }
