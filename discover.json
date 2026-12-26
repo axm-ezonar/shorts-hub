@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:00:39.700Z",
+ "generatedAt": "2026-12-26T18:56:45.550Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,46 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "Cpu37OcZkDs",
+   "title": "Rock Paper Scissors Trapdoors",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-26T17:00:02+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/Cpu37OcZkDs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Cpu37OcZkDs"
+  },
+  {
+   "videoId": "SBjDs4huaVw",
+   "title": "What Makes Pizza from Italy so Special?",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-26T14:00:39+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/SBjDs4huaVw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/SBjDs4huaVw"
+  },
+  {
+   "videoId": "Lm3OspWk3Xs",
+   "title": "The World’s Wildest Mountain Bike Trail",
+   "channel": "GoPro",
+   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
+   "handle": "@GoPro",
+   "published": "2026-12-26T14:00:05+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/Lm3OspWk3Xs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Lm3OspWk3Xs"
+  },
+  {
+   "videoId": "9p1I5nP4TYQ",
+   "title": "Zach King's Best Illusion Videos of 2026!",
+   "channel": "Zach King",
+   "channelId": "UCq8DICunczvLuJJq414110A",
+   "handle": "@ZachKing",
+   "published": "2026-12-26T13:30:20+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9p1I5nP4TYQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/9p1I5nP4TYQ"
+  },
   {
    "videoId": "Cz0KCGOTceE",
    "title": "Not Your Normal Pickup 👀",
@@ -633,16 +673,6 @@
    "url": "https://www.youtube.com/shorts/BHmIUtDT9Es"
   },
   {
-   "videoId": "9786pKu8nh8",
-   "title": "Doctor Strange vs. Black Widow: Who Survives Bear Grylls Better? | National Geographic",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-18T14:00:12+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/9786pKu8nh8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/9786pKu8nh8"
-  },
-  {
    "videoId": "SEWFgav7ULw",
    "title": "Bicep Heart Trend! 💪",
    "channel": "Alan's Universe",
@@ -803,16 +833,6 @@
    "url": "https://www.youtube.com/shorts/pFWvGjPg9Us"
   },
   {
-   "videoId": "KAjrkAa7qK4",
-   "title": "I Protected a Billionaire’s Daughter",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-12T14:30:36+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/KAjrkAa7qK4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/KAjrkAa7qK4"
-  },
-  {
    "videoId": "yYiZ8Skh-W8",
    "title": "GoPro: Best of 2026",
    "channel": "GoPro",
@@ -843,16 +863,6 @@
    "url": "https://www.youtube.com/shorts/w1LhN89ZN2I"
   },
   {
-   "videoId": "RJfesM3-n18",
-   "title": "The Most Embarrassing 911 Call Ever",
-   "channel": "Daily Dose Of Internet",
-   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
-   "handle": "@DailyDoseOfInternet",
-   "published": "2026-12-10T20:30:17+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/RJfesM3-n18/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/RJfesM3-n18"
-  },
-  {
    "videoId": "CooEpCL6LTI",
    "title": "Vulture Stalks Paraglider 🎬 Benjamin Kellett #GoPro",
    "channel": "GoPro",
@@ -871,16 +881,6 @@
    "published": "2026-12-05T17:00:06+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/YJ6MBae2ODE/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/YJ6MBae2ODE"
-  },
-  {
-   "videoId": "td4ksJ7CrRM",
-   "title": "Mini Alaskan Spine 🎬 Adria Millan #GoPro",
-   "channel": "GoPro",
-   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
-   "handle": "@GoPro",
-   "published": "2026-12-03T14:00:00+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/td4ksJ7CrRM/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/td4ksJ7CrRM"
   },
   {
    "videoId": "RQ5LAvNKGrE",
