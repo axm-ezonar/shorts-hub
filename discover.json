@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:56:45.550Z",
+ "generatedAt": "2026-12-27T01:17:26.817Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,16 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "2ExFspaUqIE",
+   "title": "She Made Fun Of The Wrong Guy",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-26T20:30:20+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/2ExFspaUqIE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/2ExFspaUqIE"
+  },
   {
    "videoId": "Cpu37OcZkDs",
    "title": "Rock Paper Scissors Trapdoors",
@@ -821,16 +831,6 @@
    "published": "2026-12-12T21:00:37+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/145pvpbBmD8/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/145pvpbBmD8"
-  },
-  {
-   "videoId": "pFWvGjPg9Us",
-   "title": "Can You Cut It Perfectly in Half?",
-   "channel": "MrBeast",
-   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
-   "handle": "@MrBeast",
-   "published": "2026-12-12T17:00:04+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/pFWvGjPg9Us/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/pFWvGjPg9Us"
   },
   {
    "videoId": "yYiZ8Skh-W8",
