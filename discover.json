@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:03:59.338Z",
+ "generatedAt": "2026-12-27T18:57:08.920Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,26 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "MZBRKgoB6Mo",
+   "title": "Maya Doomsday: Divers Search a Sacrificial Well for the Truth | Full Documentary | Nat Geo",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-27T14:00:29+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/MZBRKgoB6Mo/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/MZBRKgoB6Mo"
+  },
+  {
+   "videoId": "OOFLwrTLJ3I",
+   "title": "What Does the Fox Say? 🦊",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2026-12-27T14:00:15+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OOFLwrTLJ3I/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/OOFLwrTLJ3I"
+  },
   {
    "videoId": "R42D7-CV-oo",
    "title": "Cutting Every Time Someone Screams 😬",
@@ -643,16 +663,6 @@
    "url": "https://www.youtube.com/shorts/Ep6I5qNaJ5U"
   },
   {
-   "videoId": "89VT2fQhVIw",
-   "title": "How a Texas Football Player Became A Cartel Boss in Mexico",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-19T14:00:02+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/89VT2fQhVIw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/89VT2fQhVIw"
-  },
-  {
    "videoId": "565uU9YEP18",
    "title": "I'm Sorry for Starting This",
    "channel": "Marques Brownlee",
@@ -821,16 +831,6 @@
    "published": "2026-12-13T14:00:13+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/yvIh7RPI3Os/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/yvIh7RPI3Os"
-  },
-  {
-   "videoId": "145pvpbBmD8",
-   "title": "Unluckiest Parking Spot Ever",
-   "channel": "Daily Dose Of Internet",
-   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
-   "handle": "@DailyDoseOfInternet",
-   "published": "2026-12-12T21:00:37+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/145pvpbBmD8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/145pvpbBmD8"
   },
   {
    "videoId": "yYiZ8Skh-W8",
