@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T01:17:26.817Z",
+ "generatedAt": "2026-12-27T07:13:41.117Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -18,8 +18,16 @@
   "NASA",
   "National Geographic"
  ],
- "itemCount": 90,
- "failures": [],
+ "itemCount": 64,
+ "failures": [
+  "MrBeast Gaming: HTTP 503",
+  "Zach King: HTTP 503",
+  "Alan's Universe: HTTP 503",
+  "Airrack: HTTP 503",
+  "GoPro: HTTP 503",
+  "Marques Brownlee: HTTP 503",
+  "NASA: HTTP 503"
+ ],
  "embedBlocked": 0,
  "items": [
   {
@@ -53,26 +61,6 @@
    "url": "https://www.youtube.com/shorts/SBjDs4huaVw"
   },
   {
-   "videoId": "Lm3OspWk3Xs",
-   "title": "The World’s Wildest Mountain Bike Trail",
-   "channel": "GoPro",
-   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
-   "handle": "@GoPro",
-   "published": "2026-12-26T14:00:05+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/Lm3OspWk3Xs/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Lm3OspWk3Xs"
-  },
-  {
-   "videoId": "9p1I5nP4TYQ",
-   "title": "Zach King's Best Illusion Videos of 2026!",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-26T13:30:20+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/9p1I5nP4TYQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/9p1I5nP4TYQ"
-  },
-  {
    "videoId": "Cz0KCGOTceE",
    "title": "Not Your Normal Pickup 👀",
    "channel": "Red Bull",
@@ -101,16 +89,6 @@
    "published": "2026-12-25T17:00:39+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/tDp1uqfOTEw/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/tDp1uqfOTEw"
-  },
-  {
-   "videoId": "XYtyV8ANysA",
-   "title": "HAPPY HOLIDAYS FROM THE AU TEAM!",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-25T14:00:14+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/XYtyV8ANysA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/XYtyV8ANysA"
   },
   {
    "videoId": "QRZKSq9j8ys",
@@ -163,26 +141,6 @@
    "url": "https://www.youtube.com/shorts/Yixqo-wkDd4"
   },
   {
-   "videoId": "0ZozwjqRTt4",
-   "title": "U.S. Spacewalk 102",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-24T19:30:43+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/0ZozwjqRTt4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/0ZozwjqRTt4"
-  },
-  {
-   "videoId": "aifmSYL7v8M",
-   "title": "POV: you’re a magician",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-24T15:23:42+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/aifmSYL7v8M/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/aifmSYL7v8M"
-  },
-  {
    "videoId": "9EcrNJ3J2Wo",
    "title": "Ratatouille Restaurant",
    "channel": "Nick DiGiovanni",
@@ -223,16 +181,6 @@
    "url": "https://www.youtube.com/shorts/M8mO5bCpHDk"
   },
   {
-   "videoId": "Wv1hXdUHyRQ",
-   "title": "How to Cave Dive",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-24T00:26:36+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/Wv1hXdUHyRQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Wv1hXdUHyRQ"
-  },
-  {
    "videoId": "TX6iEBbn3eM",
    "title": "My BIGGEST ANNOUNCEMENT EVER! JOIN THE LIVE STREAM NOW!",
    "channel": "Typical Gamer",
@@ -243,16 +191,6 @@
    "url": "https://www.youtube.com/shorts/TX6iEBbn3eM"
   },
   {
-   "videoId": "UuPoIBXOttw",
-   "title": "OnePlus 16 Review But I Respect Your Time",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-23T21:05:39+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/UuPoIBXOttw"
-  },
-  {
    "videoId": "3JWoU1UP-qI",
    "title": "It’s a great day to dive into a supersized platforming adventure with Astro Bot",
    "channel": "PlayStation",
@@ -261,16 +199,6 @@
    "published": "2026-12-23T20:25:03+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/3JWoU1UP-qI/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/3JWoU1UP-qI"
-  },
-  {
-   "videoId": "dQ9NDe3BaEk",
-   "title": "What is a \"Short Stack\" Rocket?",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-23T19:38:01+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/dQ9NDe3BaEk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/dQ9NDe3BaEk"
   },
   {
    "videoId": "e0IrXveJeZA",
@@ -301,16 +229,6 @@
    "published": "2026-12-23T14:00:25+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/NhM-Y89s8yo/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/NhM-Y89s8yo"
-  },
-  {
-   "videoId": "dam28J_Eg00",
-   "title": "Guess Who’s Recording! 🎄",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-23T14:00:22+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/dam28J_Eg00/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/dam28J_Eg00"
   },
   {
    "videoId": "YnWsbMe7byw",
@@ -351,36 +269,6 @@
    "published": "2026-12-22T20:30:26+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/tNoOTtb_GiE/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/tNoOTtb_GiE"
-  },
-  {
-   "videoId": "rboninyLdiU",
-   "title": "Overnight In Abandoned Theme Parks",
-   "channel": "Airrack",
-   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
-   "handle": "@airrack",
-   "published": "2026-12-22T19:07:42+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/rboninyLdiU/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/rboninyLdiU"
-  },
-  {
-   "videoId": "blvm-NcYuoA",
-   "title": "NASA: Best of 2026",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-22T18:50:34+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/blvm-NcYuoA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/blvm-NcYuoA"
-  },
-  {
-   "videoId": "VsuJ_HCfFUQ",
-   "title": "Space Out: NASA's Roman Space Telescope",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-22T15:02:17+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/VsuJ_HCfFUQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/VsuJ_HCfFUQ"
   },
   {
    "videoId": "-fEaRPQXseU",
@@ -433,46 +321,6 @@
    "url": "https://www.youtube.com/shorts/KAFogq7O1zU"
   },
   {
-   "videoId": "_9Jn2j6tcO0",
-   "title": "Santa IS Real",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-21T22:27:23+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/_9Jn2j6tcO0"
-  },
-  {
-   "videoId": "PhI1EBqEcmc",
-   "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-21T20:32:00+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/PhI1EBqEcmc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/PhI1EBqEcmc"
-  },
-  {
-   "videoId": "qwL3u2PcwuA",
-   "title": "NASA's Mission Control of the Future",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-21T17:58:53+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/qwL3u2PcwuA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/qwL3u2PcwuA"
-  },
-  {
-   "videoId": "wzi3DLxWALg",
-   "title": "NASA Connects Lunar Operations at the Moon Base",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-21T17:58:42+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/wzi3DLxWALg/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/wzi3DLxWALg"
-  },
-  {
    "videoId": "fO9nLtc4ej8",
    "title": "Avatar Legends: The Fighting Game - Patch 5.0 Features | PS5 Games",
    "channel": "PlayStation",
@@ -483,26 +331,6 @@
    "url": "https://www.youtube.com/shorts/fO9nLtc4ej8"
   },
   {
-   "videoId": "CkgYbtpew7E",
-   "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-21T16:55:54+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/CkgYbtpew7E/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/CkgYbtpew7E"
-  },
-  {
-   "videoId": "FcVn_x53ujo",
-   "title": "the last time he was invited on a podcast….",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-21T16:32:42+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/FcVn_x53ujo/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/FcVn_x53ujo"
-  },
-  {
    "videoId": "sxicv91axjg",
    "title": "Paid content for @VisitQatar",
    "channel": "National Geographic",
@@ -511,16 +339,6 @@
    "published": "2026-12-21T15:30:39+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/sxicv91axjg/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/sxicv91axjg"
-  },
-  {
-   "videoId": "Yahr-jN2vI8",
-   "title": "Gnarly Headbang Trend",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-21T14:00:20+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/Yahr-jN2vI8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Yahr-jN2vI8"
   },
   {
    "videoId": "Ao5oRcZggls",
@@ -603,36 +421,6 @@
    "url": "https://www.youtube.com/shorts/_ZUqEla8nko"
   },
   {
-   "videoId": "LSKR1NUtAM4",
-   "title": "$100 Every Second You Survive 6 Stars",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-12-19T17:00:04+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/LSKR1NUtAM4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/LSKR1NUtAM4"
-  },
-  {
-   "videoId": "Zos0Yw-KlnM",
-   "title": "Never trust a pirate 🏴‍☠️",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-19T15:43:17+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/Zos0Yw-KlnM/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Zos0Yw-KlnM"
-  },
-  {
-   "videoId": "Ep6I5qNaJ5U",
-   "title": "Powder Skiing at Night 🎬 Nikolai Schirmer #GoPro",
-   "channel": "GoPro",
-   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
-   "handle": "@GoPro",
-   "published": "2026-12-19T14:00:16+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/Ep6I5qNaJ5U/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/Ep6I5qNaJ5U"
-  },
-  {
    "videoId": "89VT2fQhVIw",
    "title": "How a Texas Football Player Became A Cartel Boss in Mexico",
    "channel": "National Geographic",
@@ -653,16 +441,6 @@
    "url": "https://www.youtube.com/shorts/J2NeNC-PO7I"
   },
   {
-   "videoId": "565uU9YEP18",
-   "title": "I'm Sorry for Starting This",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-19T02:11:29+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/565uU9YEP18"
-  },
-  {
    "videoId": "Ot1dzVRdrNA",
    "title": "Happy holidays from all of us at NVIDIA.",
    "channel": "NVIDIA",
@@ -681,16 +459,6 @@
    "published": "2026-12-18T14:00:19+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/BHmIUtDT9Es/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/BHmIUtDT9Es"
-  },
-  {
-   "videoId": "SEWFgav7ULw",
-   "title": "Bicep Heart Trend! 💪",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-18T14:00:11+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/SEWFgav7ULw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/SEWFgav7ULw"
   },
   {
    "videoId": "DCrWodpBgqQ",
@@ -733,16 +501,6 @@
    "url": "https://www.youtube.com/shorts/KopRwfR2RJg"
   },
   {
-   "videoId": "FKPw0JcmFrE",
-   "title": "Smartphone Awards 2026!",
-   "channel": "Marques Brownlee",
-   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-   "handle": "@MKBHD",
-   "published": "2026-12-16T22:47:30+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/FKPw0JcmFrE"
-  },
-  {
    "videoId": "hUYP14z7zOQ",
    "title": "I Recreated Video Games in Real Life",
    "channel": "MrBeast",
@@ -751,16 +509,6 @@
    "published": "2026-12-16T17:00:07+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/hUYP14z7zOQ/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/hUYP14z7zOQ"
-  },
-  {
-   "videoId": "QkTo6TBFAMA",
-   "title": "Not again!?",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-16T15:22:39+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/QkTo6TBFAMA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/QkTo6TBFAMA"
   },
   {
    "videoId": "RHxSo_2jh-U",
@@ -783,46 +531,6 @@
    "url": "https://www.youtube.com/shorts/D8Cq6mFNfBs"
   },
   {
-   "videoId": "R7e5xwOeeAw",
-   "title": "Outfit Swap!",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-15T14:00:27+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/R7e5xwOeeAw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/R7e5xwOeeAw"
-  },
-  {
-   "videoId": "AIwxTRXPQHE",
-   "title": "Who Has the Best Rich Person Laugh? 🤑",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-14T14:00:08+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/AIwxTRXPQHE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/AIwxTRXPQHE"
-  },
-  {
-   "videoId": "8sHkSNDPHzw",
-   "title": "Worlds Record Gingerbread house 🎄",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-13T16:25:57+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/8sHkSNDPHzw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/8sHkSNDPHzw"
-  },
-  {
-   "videoId": "yvIh7RPI3Os",
-   "title": "The Disney Twirl ✨",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-13T14:00:13+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/yvIh7RPI3Os/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/yvIh7RPI3Os"
-  },
-  {
    "videoId": "145pvpbBmD8",
    "title": "Unluckiest Parking Spot Ever",
    "channel": "Daily Dose Of Internet",
@@ -833,14 +541,14 @@
    "url": "https://www.youtube.com/shorts/145pvpbBmD8"
   },
   {
-   "videoId": "yYiZ8Skh-W8",
-   "title": "GoPro: Best of 2026",
-   "channel": "GoPro",
-   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
-   "handle": "@GoPro",
-   "published": "2026-12-12T14:00:23+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/yYiZ8Skh-W8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/yYiZ8Skh-W8"
+   "videoId": "pFWvGjPg9Us",
+   "title": "Can You Cut It Perfectly in Half?",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-12T17:00:04+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/pFWvGjPg9Us/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/pFWvGjPg9Us"
   },
   {
    "videoId": "UbFxwXOqi9Y",
@@ -853,74 +561,114 @@
    "url": "https://www.youtube.com/shorts/UbFxwXOqi9Y"
   },
   {
-   "videoId": "w1LhN89ZN2I",
-   "title": "GTA But I Feel Pain!",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-12-11T19:00:03+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/w1LhN89ZN2I/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/w1LhN89ZN2I"
+   "videoId": "RJfesM3-n18",
+   "title": "The Most Embarrassing 911 Call Ever",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-10T20:30:17+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/RJfesM3-n18/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/RJfesM3-n18"
   },
   {
-   "videoId": "CooEpCL6LTI",
-   "title": "Vulture Stalks Paraglider 🎬 Benjamin Kellett #GoPro",
-   "channel": "GoPro",
-   "channelId": "UCqhnX4jA0A5paNd1v-zEysw",
-   "handle": "@GoPro",
-   "published": "2026-12-07T22:10:30+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/CooEpCL6LTI/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/CooEpCL6LTI"
+   "videoId": "aR-FiR0kMeQ",
+   "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-10T18:45:59+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/aR-FiR0kMeQ"
   },
   {
-   "videoId": "YJ6MBae2ODE",
-   "title": "GTA 6 Without Breaking Any Laws!",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-12-05T17:00:06+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/YJ6MBae2ODE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/YJ6MBae2ODE"
+   "videoId": "zWJG0_u9ClU",
+   "title": "Driving Mission Impact in Government With Accelerated Computing",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-10T00:36:20+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/zWJG0_u9ClU/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/zWJG0_u9ClU"
   },
   {
-   "videoId": "RQ5LAvNKGrE",
-   "title": "I Cheated Until The Theme Park Banned Me",
-   "channel": "Airrack",
-   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
-   "handle": "@airrack",
-   "published": "2026-11-26T16:10:38+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/RQ5LAvNKGrE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/RQ5LAvNKGrE"
+   "videoId": "7af1WflDD2U",
+   "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-09T22:18:23+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/7af1WflDD2U/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/7af1WflDD2U"
   },
   {
-   "videoId": "bpHpXic_LOQ",
-   "title": "Walking Across The Entire Map In GTA 6!",
-   "channel": "MrBeast Gaming",
-   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
-   "handle": "@MrBeastGaming",
-   "published": "2026-11-22T00:03:02+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/bpHpXic_LOQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/bpHpXic_LOQ"
+   "videoId": "-bVgfKB3t-g",
+   "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-09T20:36:14+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/-bVgfKB3t-g/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/-bVgfKB3t-g"
   },
   {
-   "videoId": "iYZ77j7v4GM",
-   "title": "Secretly Working At 7-11 Until I Get Fired",
-   "channel": "Airrack",
-   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
-   "handle": "@airrack",
-   "published": "2026-11-01T16:26:37+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/iYZ77j7v4GM/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/iYZ77j7v4GM"
+   "videoId": "34zsuyQn_W0",
+   "title": "Angry Birds in Real Life",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-12-04T17:00:54+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/34zsuyQn_W0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/34zsuyQn_W0"
   },
   {
-   "videoId": "6L3PaK3ZafY",
-   "title": "I Faked A Driverless Uber",
-   "channel": "Airrack",
-   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
-   "handle": "@airrack",
-   "published": "2026-10-25T17:54:41+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/6L3PaK3ZafY/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/6L3PaK3ZafY"
+   "videoId": "K1hX54cdhA8",
+   "title": "Can Arnold Schwarzenegger Guess the Weight?",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-11-30T17:00:23+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/K1hX54cdhA8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/K1hX54cdhA8"
+  },
+  {
+   "videoId": "DrMw8fOxTGk",
+   "title": "I Ate At Every Country’s Best Restaurant",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-11-28T17:00:11+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DrMw8fOxTGk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/DrMw8fOxTGk"
+  },
+  {
+   "videoId": "6C-xmYnZ_Rc",
+   "title": "Drive Around Earth In Lamborghini, Keep It!",
+   "channel": "MrBeast",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "published": "2026-11-28T17:00:01+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/6C-xmYnZ_Rc/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/6C-xmYnZ_Rc"
+  },
+  {
+   "videoId": "mJEv9rk5Uqw",
+   "title": "World’s Best Street Foods",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-11-22T14:00:27+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/mJEv9rk5Uqw/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/mJEv9rk5Uqw"
+  },
+  {
+   "videoId": "9ZqdgmaO6gM",
+   "title": "What Can You Cook With $10,000?",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-11-07T17:00:35+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9ZqdgmaO6gM/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/9ZqdgmaO6gM"
   }
  ]
 }
