@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:57:08.920Z",
+ "generatedAt": "2026-12-28T01:27:13.245Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,16 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "HTJjdMPllkQ",
+   "title": "U.S. Spacewalk 103",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-27T19:12:09+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/HTJjdMPllkQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/HTJjdMPllkQ"
+  },
   {
    "videoId": "MZBRKgoB6Mo",
    "title": "Maya Doomsday: Divers Search a Sacrificial Well for the Truth | Full Documentary | Nat Geo",
@@ -301,16 +311,6 @@
    "published": "2026-12-23T19:38:01+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/dQ9NDe3BaEk/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/dQ9NDe3BaEk"
-  },
-  {
-   "videoId": "HTJjdMPllkQ",
-   "title": "U.S. Spacewalk 103",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-23T16:38:43+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/HTJjdMPllkQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/HTJjdMPllkQ"
   },
   {
    "videoId": "e0IrXveJeZA",
