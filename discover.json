@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:21:37.849Z",
+ "generatedAt": "2026-12-28T19:06:10.109Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,16 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "oc6g1SO5PnE",
+   "title": "What makes low-poly models and crunchy textures timelessly charming?  #PS5",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-28T16:00:27+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/oc6g1SO5PnE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/oc6g1SO5PnE"
+  },
   {
    "videoId": "e-ItWmc1jnk",
    "title": "🔴 LIVE! - INFINITE 50+ WIN STREAK in FORTNITE!",
@@ -404,7 +414,7 @@
   },
   {
    "videoId": "tNoOTtb_GiE",
-   "title": "Wildest Menu Item Ever",
+   "title": "He Had One Instruction",
    "channel": "Daily Dose Of Internet",
    "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
    "handle": "@DailyDoseOfInternet",
@@ -531,16 +541,6 @@
    "published": "2026-12-21T17:58:42+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/wzi3DLxWALg/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/wzi3DLxWALg"
-  },
-  {
-   "videoId": "fO9nLtc4ej8",
-   "title": "Avatar Legends: The Fighting Game - Patch 5.0 Features | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-21T17:00:32+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/fO9nLtc4ej8/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/fO9nLtc4ej8"
   },
   {
    "videoId": "FcVn_x53ujo",
