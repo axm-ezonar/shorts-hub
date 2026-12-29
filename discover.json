@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T19:06:10.109Z",
+ "generatedAt": "2026-12-29T02:03:02.583Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,46 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "fIIg2qowiNM",
+   "title": "🔴 LIVE! - INFINITE 50+ WIN STREAK in FORTNITE! (NEVER LOSING)",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2026-12-28T23:51:25+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/fIIg2qowiNM/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/fIIg2qowiNM"
+  },
+  {
+   "videoId": "rM0njdphTL8",
+   "title": "Artemis Accords: Building a Moon Base",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-28T21:03:12+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/rM0njdphTL8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/rM0njdphTL8"
+  },
+  {
+   "videoId": "CBpxsRd5u3Y",
+   "title": "And with that, the 2026 season...",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-28T19:48:25+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/CBpxsRd5u3Y/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/CBpxsRd5u3Y"
+  },
+  {
+   "videoId": "3af5fzL9pCg",
+   "title": "U.S. Spacewalk 104",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-28T16:10:08+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/3af5fzL9pCg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/3af5fzL9pCg"
+  },
   {
    "videoId": "oc6g1SO5PnE",
    "title": "What makes low-poly models and crunchy textures timelessly charming?  #PS5",
@@ -513,36 +553,6 @@
    "url": "https://www.youtube.com/shorts/_9Jn2j6tcO0"
   },
   {
-   "videoId": "PhI1EBqEcmc",
-   "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-21T20:32:00+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/PhI1EBqEcmc/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/PhI1EBqEcmc"
-  },
-  {
-   "videoId": "qwL3u2PcwuA",
-   "title": "NASA's Mission Control of the Future",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-21T17:58:53+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/qwL3u2PcwuA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/qwL3u2PcwuA"
-  },
-  {
-   "videoId": "wzi3DLxWALg",
-   "title": "NASA Connects Lunar Operations at the Moon Base",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-21T17:58:42+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/wzi3DLxWALg/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/wzi3DLxWALg"
-  },
-  {
    "videoId": "FcVn_x53ujo",
    "title": "the last time he was invited on a podcast….",
    "channel": "Zach King",
@@ -581,16 +591,6 @@
    "published": "2026-12-21T08:00:13+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/Ao5oRcZggls/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/Ao5oRcZggls"
-  },
-  {
-   "videoId": "TGrwS2JdaRg",
-   "title": "🔴 LIVE! - INFINITE 15+ WIN STREAK in FORTNITE!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-20T23:44:12+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/TGrwS2JdaRg/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/TGrwS2JdaRg"
   },
   {
    "videoId": "m3l3JoTJdik",
@@ -704,7 +704,7 @@
   },
   {
    "videoId": "DCrWodpBgqQ",
-   "title": "He Let Karma Take Control",
+   "title": "Bro Bought the Wrong Jet Ski",
    "channel": "Daily Dose Of Internet",
    "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
    "handle": "@DailyDoseOfInternet",
