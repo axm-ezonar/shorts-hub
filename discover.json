@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T19:10:30.908Z",
+ "generatedAt": "2026-12-30T01:18:33.090Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,46 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "wKwnJdztbGg",
+   "title": "His Day Got Ruined Immediately",
+   "channel": "Daily Dose Of Internet",
+   "channelId": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "handle": "@DailyDoseOfInternet",
+   "published": "2026-12-29T20:30:27+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/wKwnJdztbGg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/wKwnJdztbGg"
+  },
+  {
+   "videoId": "AmxXwcLoykM",
+   "title": "I Secretly Lived In A Grocery Store",
+   "channel": "Airrack",
+   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
+   "handle": "@airrack",
+   "published": "2026-12-29T20:20:40+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/AmxXwcLoykM/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/AmxXwcLoykM"
+  },
+  {
+   "videoId": "sdt2k-hHrSE",
+   "title": "10 questions with someone who sees Earth a little differently. 🛰️",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-29T19:32:04+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/sdt2k-hHrSE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/sdt2k-hHrSE"
+  },
+  {
+   "videoId": "3af5fzL9pCg",
+   "title": "U.S. Spacewalk 104",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-29T19:17:04+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/3af5fzL9pCg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/3af5fzL9pCg"
+  },
   {
    "videoId": "G6dtvnz-VK4",
    "title": "2027 is shaping up nicely 📅 #PS5",
@@ -91,16 +131,6 @@
    "published": "2026-12-28T19:48:25+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/CBpxsRd5u3Y/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/CBpxsRd5u3Y"
-  },
-  {
-   "videoId": "3af5fzL9pCg",
-   "title": "U.S. Spacewalk 104",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-28T16:10:08+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/3af5fzL9pCg/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/3af5fzL9pCg"
   },
   {
    "videoId": "oc6g1SO5PnE",
@@ -823,16 +853,6 @@
    "url": "https://www.youtube.com/shorts/AIwxTRXPQHE"
   },
   {
-   "videoId": "8sHkSNDPHzw",
-   "title": "Worlds Record Gingerbread house 🎄",
-   "channel": "Zach King",
-   "channelId": "UCq8DICunczvLuJJq414110A",
-   "handle": "@ZachKing",
-   "published": "2026-12-13T16:25:57+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/8sHkSNDPHzw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/8sHkSNDPHzw"
-  },
-  {
    "videoId": "yYiZ8Skh-W8",
    "title": "GoPro: Best of 2026",
    "channel": "GoPro",
@@ -841,16 +861,6 @@
    "published": "2026-12-12T14:00:23+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/yYiZ8Skh-W8/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/yYiZ8Skh-W8"
-  },
-  {
-   "videoId": "UbFxwXOqi9Y",
-   "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-11T20:30:17+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/UbFxwXOqi9Y/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/UbFxwXOqi9Y"
   },
   {
    "videoId": "w1LhN89ZN2I",
@@ -911,16 +921,6 @@
    "published": "2026-11-01T16:26:37+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/iYZ77j7v4GM/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/iYZ77j7v4GM"
-  },
-  {
-   "videoId": "6L3PaK3ZafY",
-   "title": "I Faked A Driverless Uber",
-   "channel": "Airrack",
-   "channelId": "UCyps-v4WNjWDnYRKmZ4BUGw",
-   "handle": "@airrack",
-   "published": "2026-10-25T17:54:41+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/6L3PaK3ZafY/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/6L3PaK3ZafY"
   }
  ]
 }
