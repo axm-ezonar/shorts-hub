@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:12:21.494Z",
+ "generatedAt": "2026-12-30T19:06:25.357Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -22,6 +22,86 @@
  "failures": [],
  "embedBlocked": 0,
  "items": [
+  {
+   "videoId": "RDB4Yf4KHkE",
+   "title": "Astro's putting the holiday time to good use #PS5",
+   "channel": "PlayStation",
+   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "handle": "@PlayStation",
+   "published": "2026-12-30T18:15:34+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/RDB4Yf4KHkE/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/RDB4Yf4KHkE"
+  },
+  {
+   "videoId": "ctSHsEoSdTc",
+   "title": "Las Vegas, we’ll see you soon. 👀",
+   "channel": "NVIDIA",
+   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "handle": "@NVIDIA",
+   "published": "2026-12-30T17:24:21+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/ctSHsEoSdTc/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/ctSHsEoSdTc"
+  },
+  {
+   "videoId": "cxGQxt3LHoI",
+   "title": "Paid content for @VisitAbuDhabiChannel",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-30T17:00:06+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/cxGQxt3LHoI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/cxGQxt3LHoI"
+  },
+  {
+   "videoId": "aZEWgsQIHMI",
+   "title": "Coming Up at NASA in 2027",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-30T15:31:20+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aZEWgsQIHMI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/aZEWgsQIHMI"
+  },
+  {
+   "videoId": "Ea3DbbGvx0U",
+   "title": "The length of a year is more complicated than it seems.",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-30T15:00:00+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Ea3DbbGvx0U/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Ea3DbbGvx0U"
+  },
+  {
+   "videoId": "Uj-7fpgSVfI",
+   "title": "1 vs 10,000 Calories",
+   "channel": "Nick DiGiovanni",
+   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+   "handle": "@NickDiGiovanni",
+   "published": "2026-12-30T14:00:37+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Uj-7fpgSVfI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Uj-7fpgSVfI"
+  },
+  {
+   "videoId": "Mb_A7SqUiX8",
+   "title": "What Dying Coral Reefs Could Mean For Our Planet | Ocean Unknown | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2026-12-30T14:00:01+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Mb_A7SqUiX8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/Mb_A7SqUiX8"
+  },
+  {
+   "videoId": "G5TNaL0bn-I",
+   "title": "Cartoons in Real Life",
+   "channel": "Zach King",
+   "channelId": "UCq8DICunczvLuJJq414110A",
+   "handle": "@ZachKing",
+   "published": "2026-12-30T13:32:11+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/G5TNaL0bn-I/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/G5TNaL0bn-I"
+  },
   {
    "videoId": "MzxdwevdDqU",
    "title": "You've Never Seen Something Like This 😅",
@@ -151,6 +231,16 @@
    "published": "2026-12-28T19:48:25+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/CBpxsRd5u3Y/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/CBpxsRd5u3Y"
+  },
+  {
+   "videoId": "esHTyXXkwJI",
+   "title": "NASA's Artemis III Short Stack Tanking Test",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2026-12-28T16:25:24+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/esHTyXXkwJI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/esHTyXXkwJI"
   },
   {
    "videoId": "oc6g1SO5PnE",
@@ -393,16 +483,6 @@
    "url": "https://www.youtube.com/shorts/9EcrNJ3J2Wo"
   },
   {
-   "videoId": "CHFkH3g88G0",
-   "title": "Can You Outrun a Volcanic Eruption? | Pompeii: Out of Time with Tom Hiddleston | Nat Geo",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-24T14:00:11+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/CHFkH3g88G0/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/CHFkH3g88G0"
-  },
-  {
    "videoId": "eHlQHJFM7RA",
    "title": "🔴 LIVE! - MY BIGGEST ANNOUNCEMENT EVER!!",
    "channel": "Typical Gamer",
@@ -493,16 +573,6 @@
    "url": "https://www.youtube.com/shorts/7LRSCOSILM8"
   },
   {
-   "videoId": "NhM-Y89s8yo",
-   "title": "We thought we knew how galaxies formed—until the James Webb Space Telescope revealed we were wrong.",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-23T14:00:25+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/NhM-Y89s8yo/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/NhM-Y89s8yo"
-  },
-  {
    "videoId": "dam28J_Eg00",
    "title": "Guess Who’s Recording! 🎄",
    "channel": "Alan's Universe",
@@ -511,16 +581,6 @@
    "published": "2026-12-23T14:00:22+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/dam28J_Eg00/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/dam28J_Eg00"
-  },
-  {
-   "videoId": "YnWsbMe7byw",
-   "title": "Afterzero - The Last Drive Gameplay Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "channelId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-   "handle": "@PlayStation",
-   "published": "2026-12-23T13:15:07+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/YnWsbMe7byw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/YnWsbMe7byw"
   },
   {
    "videoId": "WY4dN_RJh-8",
@@ -563,26 +623,6 @@
    "url": "https://www.youtube.com/shorts/rboninyLdiU"
   },
   {
-   "videoId": "blvm-NcYuoA",
-   "title": "NASA: Best of 2026",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-22T18:50:34+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/blvm-NcYuoA/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/blvm-NcYuoA"
-  },
-  {
-   "videoId": "VsuJ_HCfFUQ",
-   "title": "Space Out: NASA's Roman Space Telescope",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-22T15:02:17+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/VsuJ_HCfFUQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/VsuJ_HCfFUQ"
-  },
-  {
    "videoId": "-fEaRPQXseU",
    "title": "Perfect Slice Challenge (ft. Santa)",
    "channel": "Nick DiGiovanni",
@@ -621,16 +661,6 @@
    "published": "2026-12-21T16:32:42+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/FcVn_x53ujo/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/FcVn_x53ujo"
-  },
-  {
-   "videoId": "sxicv91axjg",
-   "title": "Paid content for @VisitQatar",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-21T15:30:39+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/sxicv91axjg/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/sxicv91axjg"
   },
   {
    "videoId": "Yahr-jN2vI8",
@@ -821,36 +851,6 @@
    "published": "2026-12-15T20:30:24+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/RHxSo_2jh-U/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/RHxSo_2jh-U"
-  },
-  {
-   "videoId": "D8Cq6mFNfBs",
-   "title": "Everything I Ate In 2026",
-   "channel": "Nick DiGiovanni",
-   "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
-   "handle": "@NickDiGiovanni",
-   "published": "2026-12-15T14:00:28+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/D8Cq6mFNfBs/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/D8Cq6mFNfBs"
-  },
-  {
-   "videoId": "R7e5xwOeeAw",
-   "title": "Outfit Swap!",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-15T14:00:27+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/R7e5xwOeeAw/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/R7e5xwOeeAw"
-  },
-  {
-   "videoId": "AIwxTRXPQHE",
-   "title": "Who Has the Best Rich Person Laugh? 🤑",
-   "channel": "Alan's Universe",
-   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
-   "handle": "@AlanChikinChow",
-   "published": "2026-12-14T14:00:08+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/AIwxTRXPQHE/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/AIwxTRXPQHE"
   },
   {
    "videoId": "yYiZ8Skh-W8",
