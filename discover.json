@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:39:35.223Z",
+ "generatedAt": "2027-01-01T19:55:17.860Z",
  "source": "YouTube public channel RSS feeds",
  "channels": [
   "MrBeast",
@@ -23,6 +23,66 @@
  "embedBlocked": 0,
  "items": [
   {
+   "videoId": "h1saNYVhVio",
+   "title": "We Found a 2,000-Year-Old Roman Ship Buried in the Ocean | National Geographic",
+   "channel": "National Geographic",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "published": "2027-01-01T14:00:36+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/h1saNYVhVio/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/h1saNYVhVio"
+  },
+  {
+   "videoId": "hZf5he8lA38",
+   "title": "Missing My Friends on Christmas ❤️💚",
+   "channel": "Alan's Universe",
+   "channelId": "UC5gxP-2QqIh_09djvlm9Xcg",
+   "handle": "@AlanChikinChow",
+   "published": "2027-01-01T14:00:19+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/hZf5he8lA38/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/hZf5he8lA38"
+  },
+  {
+   "videoId": "ls9A5z915Ps",
+   "title": "This Isn't Easy 😬",
+   "channel": "Red Bull",
+   "channelId": "UCblfuW_4rakIf2h6aqANefA",
+   "handle": "@RedBull",
+   "published": "2027-01-01T08:00:07+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/ls9A5z915Ps/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/ls9A5z915Ps"
+  },
+  {
+   "videoId": "qCPO6M-OlY0",
+   "title": "🔴 LIVE! - NEW YEARS 2027 COUNTDOWN! LIVE EVENT *LORD OF THE RINGS* in FORTNITE!",
+   "channel": "Typical Gamer",
+   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+   "handle": "@TypicalGamer",
+   "published": "2027-01-01T06:04:10+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/qCPO6M-OlY0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/qCPO6M-OlY0"
+  },
+  {
+   "videoId": "4IygmiR8-_w",
+   "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2027-01-01T02:12:38+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/4IygmiR8-_w/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/4IygmiR8-_w"
+  },
+  {
+   "videoId": "rDQq1ERybPI",
+   "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+   "channel": "NASA",
+   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "handle": "@NASA",
+   "published": "2027-01-01T02:11:37+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/rDQq1ERybPI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/rDQq1ERybPI"
+  },
+  {
    "videoId": "IdbMVEZnVvU",
    "title": "*NEW* NYE Live Event! Join the Stream NOW!",
    "channel": "Typical Gamer",
@@ -31,16 +91,6 @@
    "published": "2026-12-31T21:52:49+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/IdbMVEZnVvU/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/IdbMVEZnVvU"
-  },
-  {
-   "videoId": "qCPO6M-OlY0",
-   "title": "🔴 LIVE! - NEW *LIVE EVENT* LORD OF THE RINGS in FORTNITE!",
-   "channel": "Typical Gamer",
-   "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
-   "handle": "@TypicalGamer",
-   "published": "2026-12-31T21:26:09+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/qCPO6M-OlY0/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/qCPO6M-OlY0"
   },
   {
    "videoId": "yD_hEKQAVIM",
@@ -403,16 +453,6 @@
    "url": "https://www.youtube.com/shorts/HTJjdMPllkQ"
   },
   {
-   "videoId": "MZBRKgoB6Mo",
-   "title": "Maya Doomsday: Divers Search a Sacrificial Well for the Truth | Full Documentary | Nat Geo",
-   "channel": "National Geographic",
-   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-   "handle": "@NatGeo",
-   "published": "2026-12-27T14:00:29+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/MZBRKgoB6Mo/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/MZBRKgoB6Mo"
-  },
-  {
    "videoId": "OOFLwrTLJ3I",
    "title": "What Does the Fox Say? 🦊",
    "channel": "Alan's Universe",
@@ -543,16 +583,6 @@
    "url": "https://www.youtube.com/shorts/Yixqo-wkDd4"
   },
   {
-   "videoId": "0ZozwjqRTt4",
-   "title": "U.S. Spacewalk 102",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-24T19:30:43+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/0ZozwjqRTt4/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/0ZozwjqRTt4"
-  },
-  {
    "videoId": "aifmSYL7v8M",
    "title": "POV: you’re a magician",
    "channel": "Zach King",
@@ -571,16 +601,6 @@
    "published": "2026-12-24T14:00:19+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/9EcrNJ3J2Wo/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/9EcrNJ3J2Wo"
-  },
-  {
-   "videoId": "M8mO5bCpHDk",
-   "title": "Gifts Delivered 🤝 Fast Exit",
-   "channel": "Red Bull",
-   "channelId": "UCblfuW_4rakIf2h6aqANefA",
-   "handle": "@RedBull",
-   "published": "2026-12-24T08:00:12+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/M8mO5bCpHDk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/M8mO5bCpHDk"
   },
   {
    "videoId": "Wv1hXdUHyRQ",
@@ -611,16 +631,6 @@
    "published": "2026-12-23T20:25:03+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/3JWoU1UP-qI/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/3JWoU1UP-qI"
-  },
-  {
-   "videoId": "dQ9NDe3BaEk",
-   "title": "What is a \"Short Stack\" Rocket?",
-   "channel": "NASA",
-   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "handle": "@NASA",
-   "published": "2026-12-23T19:38:01+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/dQ9NDe3BaEk/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/dQ9NDe3BaEk"
   },
   {
    "videoId": "e0IrXveJeZA",
@@ -831,16 +841,6 @@
    "published": "2026-12-17T14:00:04+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
    "url": "https://www.youtube.com/shorts/OQqZc8jLkHg"
-  },
-  {
-   "videoId": "KopRwfR2RJg",
-   "title": "Building More Efficient AI Factories from Design to Production",
-   "channel": "NVIDIA",
-   "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "handle": "@NVIDIA",
-   "published": "2026-12-17T11:00:10+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/KopRwfR2RJg/hqdefault.jpg",
-   "url": "https://www.youtube.com/shorts/KopRwfR2RJg"
   },
   {
    "videoId": "FKPw0JcmFrE",
